@@ -27,6 +27,7 @@ After the deadline for proposals are in, students will put their names on lists 
 1   | [[Joseph's Proposal Example]]                     | 1
 2   | [[Frasgird]]                                      | 2
 3   | [[Project Planner App]]                           | 1
+4   | [[Train Your Item (Video Game)]]                  | 1
 
 Notes
 
