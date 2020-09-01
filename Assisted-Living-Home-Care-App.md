@@ -3,7 +3,7 @@
 I suggest an application similar in style to Airbnb, that would allow health care providers to list their profiles, certificates, degrees, etc. Families can review the applicants and hire people to take care of their elderly parents.  
 Families can also post their needs such as hours per day, days per week, special needs, etc, and health care providers can apply.
 
-both providers and families can leave reviews for each other.  With the cost of assisted living facilities on the rise, this application will allow the elderly to remain in the comfort of their own homes while still receiving the care the need.
+Both providers and families can leave reviews for each other.  With the cost of assisted living facilities on the rise, this application will allow the elderly to remain in the comfort of their own homes while still receiving the care they need.
 
 ## Interested Individuals
 1. Chester Davison
