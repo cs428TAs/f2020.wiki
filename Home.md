@@ -29,6 +29,7 @@ After the deadline for proposals are in, students will put their names on lists 
 3   | [[Project Planner App]]                           | 1
 4   | [[Train Your Item (Video Game)]]                  | 1
 5   | [[Career Coaching Platform]]                      | 2 (Closed)
+6   | [[Assisted Living Home Care App]]                 | 1 
 
 Notes
 
