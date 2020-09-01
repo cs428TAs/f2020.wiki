@@ -1,5 +1,3 @@
-# Assisted Living Home Care App
-
 ### As the boomer generation ages, many families are looking for alternatives to putting their parents into full time assisted living facilities.  
 
 I suggest an application similar in style to Airbnb, that would allow health care providers to list their profiles, certificates, degrees, etc. Families can review the applicants and hire people to take care of their elderly parents.  
