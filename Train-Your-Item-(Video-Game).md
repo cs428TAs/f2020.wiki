@@ -2,3 +2,7 @@ A shooter game in which you play as a character with an item (be it a gun, wand,
 - If you are super accurate, your item becomes more accurate/has higher hit power
 - If you are a fast shooter, your item starts to have a faster higher rate
 - etc...
+
+## Interested Individuals
+
+1. Josiah Saunders
