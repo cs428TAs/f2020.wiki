@@ -25,3 +25,6 @@ Trying to gamify being environmentally friendly. You start with level 1 of vario
 * Share buttons
 * Link to daily environment article
 * Link to partners for rewards
+
+### Interested Individuals
+* Jacob Stern
