@@ -12,6 +12,7 @@ Trying to gamify being environmentally friendly. You start with level 1 of vario
 
 
 ### Basic Features
+* Home Screen
 * Daily Quiz
 * Daily push notifications reminding you to take the quiz
 * Levels interface
