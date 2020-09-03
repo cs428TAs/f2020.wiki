@@ -1,0 +1,25 @@
+# Event Planning App
+
+## Interested Students:
+> Sam Hopkins
+
+Ever need to plan an event? Like a party, wedding, maybe even a family reunion? Its hard to coordinate all the moving pieces that go into planning an event: location, time, what needs to be done, who needs to bring food, etc.
+
+The goal of this application would be to provide a collaborative app for those who want to coordinate party planning. This would have all the information on one page, that could be easily editable by those who are invited to the event. Now next time you need to know how to get to the family reunion out of state, you know exactly where to go!
+
+This would most likely be built with something like Angular or React, and while I was thinking it would be both a mobile application and web application, I think the most likely would be to consider it a web application. 
+
+Features expected (subject to change):
+* Assignable tasks (todo list)
+* Location (would be cool to have a google maps api or something similar)
+* Editable information for each task
+* View only and Edit roles for those invited to view
+
+These were some of my ideas as I was brainstorming what would need to be in an event planning application. This will most likely change!
+
+
+***
+
+***
+
+***
