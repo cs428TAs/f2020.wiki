@@ -34,6 +34,7 @@ After the deadline for proposals are in, students will put their names on lists 
 8   | [[Event planning app]]                            | 1
 9   | [[Health History]]                                | 1
 10  | [[Carpet Inventory Backend]]                      | 1
+11  | [[Chef's Pal]]                                    | 1
 
 Notes
 
