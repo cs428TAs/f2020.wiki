@@ -5,3 +5,6 @@ Every time you go to a doctor's office, they require that you fill out a health 
 _Example scenario: Tim just crashed into another skier on the slope and tore his achilles tendon. His friends hurry him to a hospital where, instead of filling out a form of what he remembers about his health over the years (what do all those big words mean anyway?), he pulls out his phone and provides a QR code to the receptionist. Because this is a hip and cool hospital, she scans the QR code and simply asks him what his condition is. He briefly explains and she enters it into the web page that the QR code pulled up. He jumps the long line of people who are still filling out forms in the waiting area and is the next to be seen by the doctor on duty._
 
 Ultimately, **Health History** is meant to make doctor's visits easier and less stressful while also helping doctor's have all the information that they need to better provide the care you need.
+
+### Interested Individuals
+   1. Tess Mika
