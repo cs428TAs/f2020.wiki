@@ -33,6 +33,7 @@ After the deadline for proposals are in, students will put their names on lists 
 7   | [[Carbon Footprint Reduction Game]]               | 1
 8   | [[Event planning app]]                            | 1
 9   | [[Health History]]                                | 1
+10  | [[Carpet Inventory Backend]]                      | 1
 
 Notes
 
