@@ -19,7 +19,3 @@ These were some of my ideas as I was brainstorming what would need to be in an e
 
 
 ***
-
-***
-
-***
