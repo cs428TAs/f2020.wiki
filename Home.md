@@ -35,6 +35,7 @@ After the deadline for proposals are in, students will put their names on lists 
 9   | [[Health History]]                                | 1
 10  | [[Carpet Inventory Backend]]                      | 1
 11  | [[Chef's Pal]]                                    | 1
+12  | [[Stream Esports Stats Counter]]                  | 1
 
 Notes
 
