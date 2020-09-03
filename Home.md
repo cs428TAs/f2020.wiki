@@ -32,6 +32,7 @@ After the deadline for proposals are in, students will put their names on lists 
 6   | [[Assisted Living Home Care App]]                 | 2 
 7   | [[Carbon Footprint Reduction Game]]               | 1
 8   | [[Event planning app]]                            | 1
+9   | [[Health History]]                                | 1
 
 Notes
 
