@@ -1,0 +1,1 @@
+Creation of backend for a carpet inventorying system that has to keep a database of carpet manufacturers, styles, colors, unique roll barcodes, etc.
