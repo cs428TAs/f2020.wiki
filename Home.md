@@ -32,7 +32,7 @@ After the deadline for proposals are in, students will put their names on lists 
 6   | [[Assisted Living Home Care App]]                 | 2 
 7   | [[Carbon Footprint Reduction Game]]               | 1
 8   | [[Event planning app]]                            | 1
-9   | [[Health History]]                                | 1
+9   | [[Health History]]                                | 2
 10  | [[Carpet Inventory Backend]]                      | 1
 11  | [[Chef's Pal]]                                    | 1
 12  | [Stream Esports Stats Counter](https://github.com/cs428TAs/f2020/wiki/Stream-Esports-Stat-Counter)                  | 1
