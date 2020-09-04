@@ -36,8 +36,8 @@ After the deadline for proposals are in, students will put their names on lists 
 10  | [[Carpet Inventory Backend]]                      | 1
 11  | [[Chef's Pal]]                                    | 2
 12  | [Stream Esports Stats Counter](https://github.com/cs428TAs/f2020/wiki/Stream-Esports-Stat-Counter)                  | 1
-13  | [[DNS Analytics Viewer]]                          | 1
-14  | [[Chore Chart]]                                   | 1
+13  | [[DNS Analytics Viewer]]                          | 2
+14  | [[Chore Chart]]                                   | 2
 
 Notes
 
