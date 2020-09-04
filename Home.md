@@ -31,7 +31,7 @@ After the deadline for proposals are in, students will put their names on lists 
 5   | [[Career Coaching Platform]]                      | 2 (Closed)
 6   | [[Assisted Living Home Care App]]                 | 2 
 7   | [[Carbon Footprint Reduction Game]]               | 1
-8   | [[Event planning app]]                            | 2
+8   | [[Event planning app]]                            | 3
 9   | [[Health History]]                                | 2
 10  | [[Carpet Inventory Backend]]                      | 1
 11  | [[Chef's Pal]]                                    | 2
