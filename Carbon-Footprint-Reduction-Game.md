@@ -29,3 +29,4 @@ Trying to gamify being environmentally friendly. You start with level 1 of vario
 
 ### Interested Individuals
 * Jacob Stern
+* Tyler Larsen
