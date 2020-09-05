@@ -40,6 +40,8 @@ After the deadline for proposals are in, students will put their names on lists 
 14  | [[Chore Chart]]                                   | 3
 15  | [[Friend Finder]]                                 | 1
 16  | [[Vehicle Maintenance Tracker]]                   | 2
+17  | [[Vehicle Inspection by Unbiased Independent Contractor]]                   | 1
+18  | [[A minecraft mod of some sort]]                   | 1
 
 Notes
 
