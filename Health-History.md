@@ -9,3 +9,4 @@ Ultimately, **Health History** is meant to make doctor's visits easier and less 
 ### Interested Individuals
    1. Tess Mika
    2. Chester Davison
+   3. Tyler Larsen
