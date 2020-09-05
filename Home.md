@@ -39,6 +39,7 @@ After the deadline for proposals are in, students will put their names on lists 
 13  | [[DNS Analytics Viewer]]                          | 2
 14  | [[Chore Chart]]                                   | 2
 15  | [[Friend Finder]]                                 | 1
+16  | [[Vehicle Maintenance Tracker]]                   | 1
 
 Notes
 
