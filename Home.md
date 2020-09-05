@@ -42,6 +42,7 @@ After the deadline for proposals are in, students will put their names on lists 
 16  | [[Vehicle Maintenance Tracker]]                   | 2
 17  | [[Trusted Vehicle Inspections; an effort to reduce car repair scams]]                   | 1
 18  | [[A minecraft mod of some sort]]                   | 1
+19  | [[A more subtle Ncage Chrome extension]]                   | 1
 
 Notes
 
