@@ -14,3 +14,4 @@ Additional features that could be added time permitting (feel free to add to thi
 Interested parties:
 > * Jacob Williams
 > * Tyler Larsen
+> * Thomas Visser
