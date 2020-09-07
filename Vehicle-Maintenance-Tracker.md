@@ -15,3 +15,4 @@ Interested parties:
 > * Jacob Williams
 > * Tyler Larsen
 > * Thomas Visser
+> * Jason Cannon
