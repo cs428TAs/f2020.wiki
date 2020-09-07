@@ -6,6 +6,7 @@ Interested Students:
 > * Josiah Saunders
 > * Jacob Williams
 > * Tyler Larsen
+> * Nate Barlow
 
 Ever need to plan an event? Like a party, wedding, maybe even a family reunion? Its hard to coordinate all the moving pieces that go into planning an event: location, time, what needs to be done, who needs to bring food, etc.
 
