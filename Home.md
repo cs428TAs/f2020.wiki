@@ -45,6 +45,7 @@ After the deadline for proposals are in, students will put their names on lists 
 19  | [[A more subtle Ncage Chrome extension]]                   | 2
 20  | [[Shelf app]]                   | 1
 21  | [[Grocery Hawk]]                                  | 1
+22  | [[Collaboration Tool for Family Business]]        | 1
 
 Notes
 
