@@ -3,3 +3,4 @@ Have you ever spent forever trying to decide which store to go to to find the ch
 ## Interested Individuals
 
 1. Tyler Larsen
+2. Jason Cannon
