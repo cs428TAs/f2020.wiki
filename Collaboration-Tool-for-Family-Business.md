@@ -5,4 +5,7 @@ Our goal would be to build a stand-alone web application that we could then give
 
 ## Motivation
 I am interested in working on a project that is meaningful and fulfilling to me. Trestlewood is a family company that I have worked many summers for. Although I do not currently work at Trestlewood, I am interested in working there in the future after gaining experience in the software industry. I think it would be fulfilling to build something that might benefit an existing small business.
+
+## Interested Individuals
+* Jason Cannon
  
