@@ -6,4 +6,4 @@ Such an application would make it more difficult for vehicle specialists to take
 
 Interested:
 Riley Parish
-Jacob Stern
+* Jacob Stern
