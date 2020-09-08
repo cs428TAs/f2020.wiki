@@ -10,3 +10,6 @@ Voting system for best instantiations of specific pieces (i.e. which is the gold
 Duplicate detection.
 
 Obviously the full extent of this project is beyond the scope of this class, but I think a basic implementation would be a fun semester project.
+
+Interested:
+Jacob Stern
