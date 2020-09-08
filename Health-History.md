@@ -10,3 +10,4 @@ Ultimately, **Health History** is meant to make doctor's visits easier and less 
    1. Tess Mika
    2. Chester Davison
    3. Tyler Larsen
+   4. Morgan Hokanson
