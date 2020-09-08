@@ -3,3 +3,7 @@ My wife and I went to Jiffy Lube the other day to get our oil changed. As we lef
 So what if there was an application where you could hire an independent (qualified) contractor to inspect your car? Their job wouldn't be to fix any problems, only to run the inspection and tell you what needed to be fixed later at a shop. That way, no one is motivated to lie to you about what is wrong with your car. You can trust their assessment because they get paid regardless of whether or not they find anything wrong with your vehicle, and you won't spend hundreds of dollars fixing fake problems reported by unscrupulous repairman.
 
 Such an application would make it more difficult for vehicle specialists to take advantage of regular consumers who don't know much about their car, and would allow engineers to inspect vehicles and make some easy money on the side: win-win. I don't know for sure if consumers would be interested in such a product, but if there's a market for it it could actually be a viable, useful, lucrative application.
+
+Interested:
+Riley Parish
+Jacob Stern
