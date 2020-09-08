@@ -48,6 +48,7 @@ After the deadline for proposals are in, students will put their names on lists 
 22  | [[Collaboration Tool for Family Business]]        | 1
 22  | [[Sheet Music Transcription Application]]         | 2
 23  | [[Simple .io Game]]         | 1
+24  | [[3D Printer Sharing App (Uber for 3D printing)]]         | 1
 
 Notes
 
