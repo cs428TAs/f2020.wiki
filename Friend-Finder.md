@@ -2,5 +2,7 @@ With online classes, it is harder to make new friends in classes because you can
 
 This website (or maybe mobile app) will allow you to find friends/partners/study groups in your classes based on similar interests, skills, or available times to meet. 
 
+* Note:  Would you consider changing this to find workout partners at the gym?  (Chester Davison)
+
 ### Interested People
 * Morgan Hokanson
