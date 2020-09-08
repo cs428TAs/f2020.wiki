@@ -4,6 +4,8 @@ So what if there was an application where you could hire an independent (qualifi
 
 Such an application would make it more difficult for vehicle specialists to take advantage of regular consumers who don't know much about their car, and would allow engineers to inspect vehicles and make some easy money on the side: win-win. I don't know for sure if consumers would be interested in such a product, but if there's a market for it it could actually be a viable, useful, lucrative application.
 
+TL;DR: basically people with the technical skill to inspect vehicles would register with the app and consumers could schedule to meet with them and pay them to generate a health report of their vehicle (but not repair it). Then you could go tell a shop later that you want X, Y, and Z fixed on your car and you can trust that you're not paying for unnecessary repairs.
+
 Interested:
 * Riley Parish
 * Jacob Stern
