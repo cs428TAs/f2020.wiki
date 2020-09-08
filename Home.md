@@ -46,6 +46,7 @@ After the deadline for proposals are in, students will put their names on lists 
 20  | [[Shelf app]]                   | 1
 21  | [[Grocery Hawk]]                                  | 2
 22  | [[Collaboration Tool for Family Business]]        | 1
+22  | [[Sheet Music Transcription Application]]         | 1
 
 Notes
 
