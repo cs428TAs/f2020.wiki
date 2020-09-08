@@ -41,7 +41,7 @@ After the deadline for proposals are in, students will put their names on lists 
 15  | [[Friend Finder]]                                 | 1
 16  | [[Vehicle Maintenance Tracker]]                   | 5
 17  | [[Trusted Vehicle Inspections; an effort to reduce car repair scams]]                   | 2
-18  | [[A minecraft mod of some sort]]                   | 1
+18  | [[A minecraft mod of some sort]]                   | 2
 19  | [[A more subtle Ncage Chrome extension (for pranking friends)]]                   | 2
 20  | [[Shelf app]]                   | 1
 21  | [[Grocery Hawk]]                                  | 4
