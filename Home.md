@@ -31,9 +31,9 @@ After the deadline for proposals are in, students will put their names on lists 
 5   | [[Career Coaching Platform]]                      | 2 (Closed)
 6   | [[Assisted Living Home Care App]]                 | 5
 7   | [[Carbon Footprint Reduction Game]]               | 7
-8   | [[Event planning app]]                            | 7
+8   | [[Event planning app]]                            | 8
 9   | [[Health History]]                                | 4
-10  | [[Carpet Inventory Backend]]                      | 1
+10  | [[Carpet Inventory Backend]]                      | 2
 11  | [[Chef's Pal]]                                    | 4
 12  | [Stream Esports Stats Counter](https://github.com/cs428TAs/f2020/wiki/Stream-Esports-Stat-Counter)                  | 2
 13  | [[DNS Analytics Viewer]]                          | 2
@@ -44,13 +44,13 @@ After the deadline for proposals are in, students will put their names on lists 
 18  | [[A minecraft mod of some sort]]                   | 2
 19  | [[A more subtle Ncage Chrome extension (for pranking friends)]]                   | 2
 20  | [[Shelf app]]                   | 3
-21  | [[Grocery Hawk]]                                  | 7
+21  | [[Grocery Hawk]]                                  | 8
 22  | [[Collaboration Tool for Family Business]]        | 1
 22  | [[Sheet Music Transcription Application]]         | 2
 23  | [[Simple .io Game]]         | 1
 24  | [[3D Printer Sharing App (Uber for 3D printing)]]         | 1
 25  | [Hot Dog / Not Hot Dog ](https://github.com/cs428TAs/f2020/wiki/Hot-Dog---Not-Hot-Dog)                   | 0
-25  | [A simple texting app for Android](https://github.com/cs428TAs/f2020/wiki/A-simple-texting-app-for-Android) | 1
+25  | [A simple texting app for Android](https://github.com/cs428TAs/f2020/wiki/A-simple-texting-app-for-Android) | 2
 26  | [A clean homework management app for Android](https://github.com/cs428TAs/f2020/wiki/A-clean-homework-management-app-for-Android) | 1
 
 Notes
