@@ -30,7 +30,7 @@ After the deadline for proposals are in, students will put their names on lists 
 4   | [[Train Your Item (Video Game)]]                  | 1
 5   | [[Career Coaching Platform]]                      | 2 (Closed)
 6   | [[Assisted Living Home Care App]]                 | 4
-7   | [[Carbon Footprint Reduction Game]]               | 5
+7   | [[Carbon Footprint Reduction Game]]               | 6
 8   | [[Event planning app]]                            | 7
 9   | [[Health History]]                                | 4
 10  | [[Carpet Inventory Backend]]                      | 1
