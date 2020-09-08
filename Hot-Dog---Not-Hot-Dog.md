@@ -2,5 +2,4 @@ An app that allows the user to take a photograph of an object then tells the use
 
 ## Interested Individuals
 
-1. Jian Yang
-2. ???
+1.  ???
