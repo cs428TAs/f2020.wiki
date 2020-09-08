@@ -50,6 +50,7 @@ After the deadline for proposals are in, students will put their names on lists 
 23  | [[Simple .io Game]]         | 1
 24  | [[3D Printer Sharing App (Uber for 3D printing)]]         | 1
 25  | [Hot Dog / Not Hot Dog ](https://github.com/cs428TAs/f2020/wiki/Hot-Dog---Not-Hot-Dog)                   | 0
+25  | [A simple texting app for Android](https://github.com/cs428TAs/f2020/wiki/A-simple-texting-app-for-Android) | 0
 
 Notes
 
