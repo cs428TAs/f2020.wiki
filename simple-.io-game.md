@@ -1,1 +1,0 @@
-I want to make a simple .io game. Examples of io games that have been really successful are Slither.io, Agar.io, Hole.io and others.  
