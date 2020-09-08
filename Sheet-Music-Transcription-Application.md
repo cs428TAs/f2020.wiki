@@ -11,5 +11,9 @@ Other possible features:
 
 Obviously the full extent of this project is beyond the scope of this class, but I think a basic implementation would be a fun semester project.
 
+Links:
+
+https://en.wikipedia.org/wiki/Digital_sheet_music
+
 Interested:
 Jacob Stern
