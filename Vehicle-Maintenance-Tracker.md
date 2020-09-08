@@ -17,3 +17,4 @@ Interested parties:
 > * Thomas Visser
 > * Jason Cannon
 > * Dillon Harris
+> * Nate Barlow
