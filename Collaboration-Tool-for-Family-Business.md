@@ -10,4 +10,5 @@ I am interested in working on a project that is meaningful and fulfilling to me.
 
 ## Interested Individuals
 * Jason Cannon
+* Chester Davison
  
