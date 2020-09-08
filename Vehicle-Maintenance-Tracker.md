@@ -16,3 +16,4 @@ Interested parties:
 > * Tyler Larsen
 > * Thomas Visser
 > * Jason Cannon
+> * Dillon Harris
