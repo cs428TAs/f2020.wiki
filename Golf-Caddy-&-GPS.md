@@ -11,3 +11,8 @@ The main features I want from this app would be:
 A bonus feature would be to implement small and unobtrusive ads in the app, because rather than charge users premiums to access features, I would rather pay my bills with golf-related ads that don't take much space/time in the UX.
 
 This will require a backend server to store persistent data. I like using Django because it has some nice out of the box features.
+
+
+## Interested Individuals
+
+1. Brian Carter
