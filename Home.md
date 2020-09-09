@@ -55,6 +55,7 @@ After the deadline for proposals are in, students will put their names on lists 
 27  | [The Weasleys' Magic Clock](https://github.com/cs428TAs/f2020/wiki/The-Weasleys'-Magic-Clock) | 2
 28  | [Golf Caddy & GPS](https://github.com/cs428TAs/f2020/wiki/Golf-Caddy-&-GPS) | 1
 29  | [Mentor Finders Business](https://github.com/cs428TAs/f2020/wiki/Mentor-Finders) | 1
+30  | [Alibaba For American Manufacturers](https://github.com/cs428TAs/f2020/wiki/Alibaba-for-American-Manufacturers) | 1
 Notes
 
 1 You may wish to copy the proposal example. You will need a list of interested individuals at the bottom of the page.
