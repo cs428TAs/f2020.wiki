@@ -16,7 +16,8 @@ Interactions could include, but are not limited to:
 4. Embedding objects that the avatar puts on the floor (Ex: You could put an 'Zoom' icon on the floor and embed it with the URL to your standup meeting so that everyone can click on that and be taken to standup)
 > These are just ideas and an MVP will need to be defined as a group of what we want to try to accomplish this semester.
 
-Problems it solves: In a fun way, it enables you to feel like you're working together as a team, even though you're all remote. You could have witty banter, something that my team feels like is lost now that all communication is on slack and zoom. More fun interactions or game-like elements could be added into this virtual office to make it even better.
+### Problems it solves
+In a fun way, it enables you to feel like you're working together as a team, even though you're all remote. You could have witty banter, something that my team feels like is lost now that all communication is on slack and zoom. More fun interactions or game-like elements could be added into this virtual office to make it even better.
 
 This would be a web-based application. Something that would be fun and could solve a lot of problems. 
 
