@@ -12,3 +12,8 @@ Platforms:
 
 Technologies:
  Im open to anything, but I think id like to do a React frontend and Node.js backend.
+
+
+## Interested Individuals
+
+1. Brian Carter
