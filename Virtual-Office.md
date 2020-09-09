@@ -1,4 +1,4 @@
-# Virtual office. 
+# Virtual office
 
 ### Idea
 
