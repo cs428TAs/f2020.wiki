@@ -13,7 +13,7 @@ Interactions could include, but are not limited to:
 1. Private messaging between avatars
 2. Public messaging to everyone within a certain physical distance in the game
 3. Game like features (dancing avatars, hats, etc.)
-4. Embedding objects that the avatar puts on the floor (Ex: You could put a 'Zoom' icon on the floor and embed it with the URL to your standup meeting so that everyone can click on that and be taken to standup)
+4. Embedding objects that the avatar puts on the floor (Ex: You could put a 'Zoom' icon on the floor and embed it with the URL to your team meeting so that everyone can click on that and be taken to the team meeting)
 > These are just ideas and an MVP will need to be defined as a group of what we want to try to accomplish this semester.
 
 ### Problems it solves
