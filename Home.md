@@ -26,7 +26,7 @@ After the deadline for proposals are in, students will put their names on lists 
 ----|---------------------------------------------------|----------------------------
 1   | [[Joseph's Proposal Example]]                     | 2
 2   | [[Frasgird]]                                      | 1
-3   | [[Project Planner App]]                           | 2
+3   | [[Project Planner App]]                           | 3
 4   | [[Train Your Item (Video Game)]]                  | 1
 5   | [[Career Coaching Platform]]                      | 2 (Closed)
 6   | [[Assisted Living Home Care App]]                 | 5
@@ -42,12 +42,12 @@ After the deadline for proposals are in, students will put their names on lists 
 16  | [[Vehicle Maintenance Tracker]]                   | 6
 17  | [[Trusted Vehicle Inspections; an effort to reduce car repair scams]]                   | 2
 18  | [[A minecraft mod of some sort]]                   | 2
-19  | [[A more subtle Ncage Chrome extension (for pranking friends)]]                   | 2
+19  | [[A more subtle Ncage Chrome extension (for pranking friends)]]                   | 3
 20  | [[Shelf app]]                   | 3
 21  | [[Grocery Hawk]]                                  | 9
 22  | [[Collaboration Tool for Family Business]]        | 2
 22  | [[Sheet Music Transcription Application]]         | 2
-23  | [[Simple .io Game]]         | 1
+23  | [[Simple .io Game]]         | 2
 24  | [[3D Printer Sharing App (Uber for 3D printing)]]         | 2
 25  | [Hot Dog / Not Hot Dog ](https://github.com/cs428TAs/f2020/wiki/Hot-Dog---Not-Hot-Dog)                   | 0
 25  | [A simple texting app for Android](https://github.com/cs428TAs/f2020/wiki/A-simple-texting-app-for-Android) | 2
