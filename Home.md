@@ -53,6 +53,7 @@ After the deadline for proposals are in, students will put their names on lists 
 25  | [A simple texting app for Android](https://github.com/cs428TAs/f2020/wiki/A-simple-texting-app-for-Android) | 2
 26  | [A clean homework management app for Android](https://github.com/cs428TAs/f2020/wiki/A-clean-homework-management-app-for-Android) | 2
 27  | [The Weasleys' Magic Clock](https://github.com/cs428TAs/f2020/wiki/The-Weasleys'-Magic-Clock) | 2
+28  | [Golf Caddy & GPS](https://github.com/cs428TAs/f2020/wiki/Golf-Caddy-&-GPS) | 1
 
 Notes
 
