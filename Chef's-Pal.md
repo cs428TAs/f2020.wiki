@@ -2,3 +2,4 @@ A web app for finding recipes where you enter the ingredients that you want to u
 Interested parties:
 > * Jacob Williams
 > * Tyler Larsen
+> * DoHyeon Jeon
