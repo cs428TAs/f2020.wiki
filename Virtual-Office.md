@@ -7,7 +7,7 @@ Companies all across the world are struggling to find out how to provide an 'In-
 
 ### Solution 
 
-You have an avatar, you can walk over to your team and see their avatars. You can type and have messages go above your head and interact with the players around you. 
+Log in to the site and you will see your custom avatar, you can walk over to your team and see their avatars. You can type and have messages go above your head and interact with the players around you. 
 
 Interactions could include, but are not limited to:
 1. Private messaging between avatars
