@@ -6,5 +6,5 @@ If we have time, we could even add extra libraries of alternative images. Toilet
 The end product would be a Chrome extension that anyone could download and install to prank their friends.
 
 Interested:
-* 
+* Brian Carter
 * Thomas Visser
