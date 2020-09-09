@@ -1,8 +1,20 @@
 # Virtual office
 
-### Idea
+### Problem
 
-You have an avatar, you can walk over to your team and see their avatars. You can type and have messages go above your head and interact with the players around you. You can do a private chat or speak to everyone within a certain distance. With everyone working remote, this brings together the feeling of being 'In an office' while working remotely.
+Companies all across the world are struggling to find out how to provide an 'In-Office' experience while being remote.
+
+
+### Solution 
+
+You have an avatar, you can walk over to your team and see their avatars. You can type and have messages go above your head and interact with the players around you. 
+
+Interactions could include, but are not limited to:
+1. Private messaging between avatars
+2. Public messaging to everyone within a certain physical distance in the game
+3. Game like features (dancing avatars, hats, etc.)
+4. Embedding objects that the avatar puts on the floor (Ex: You could put an 'Zoom' icon on the floor and embed it with the URL to your standup meeting so that everyone can click on that and be taken to standup)
+> These are just ideas and an MVP will need to be defined as a group of what we want to try to accomplish this semester.
 
 Problems it solves: In a fun way, it enables you to feel like you're working together as a team, even though you're all remote. You could have witty banter, something that my team feels like is lost now that all communication is on slack and zoom. More fun interactions or game-like elements could be added into this virtual office to make it even better.
 
