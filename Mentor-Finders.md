@@ -8,5 +8,5 @@ Details:
 2. Mentors can also post schedules and you can pay to have 1:1 time with a mentor to ask specific questions, get tailored advice, etc.
 3. Mentee's pay to have access to content.
 
-# Interested Individuals:
+## Interested Individuals:
 1. Nate Hood 
