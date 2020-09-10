@@ -56,7 +56,7 @@ After the deadline for proposals are in, students will put their names on lists 
 28  | [Golf Caddy & GPS](https://github.com/cs428TAs/f2020/wiki/Golf-Caddy-&-GPS) | 2
 29  | [Mentor Finders Business](https://github.com/cs428TAs/f2020/wiki/Mentor-Finders) | 1
 30  | [Alibaba For American Manufacturers](https://github.com/cs428TAs/f2020/wiki/Alibaba-for-American-Manufacturers) | 2
-31  | [Virtual Office Covid-19 Solution](https://github.com/cs428TAs/f2020/wiki/Virtual-Office) | 2
+31  | [Virtual Office Covid-19 Solution](https://github.com/cs428TAs/f2020/wiki/Virtual-Office) | 3
 32  | [Chat to Learn Languages](https://github.com/cs428TAs/f2020/wiki/Chat-to-Learn-Languages) | 1
 Notes
 
