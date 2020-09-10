@@ -5,3 +5,4 @@ I propose a system which uses an Android app to track whether family members ent
 ### Interested Individuals
 * Ryan West
 * Chester Davison
+* Dillon Harris
