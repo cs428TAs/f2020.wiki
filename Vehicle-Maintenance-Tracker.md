@@ -9,7 +9,7 @@ Additional features that could be added time permitting (feel free to add to thi
  - Info pages on fuel efficiency, lifetime of vehicle, price, etc. created from the information that users enter about their vehicles
  - Notifications about recalls or other threats/warnings having to do with your specific vehicle
  - Place where people can find a list of vehicles that fit certain search criteria
- - Forum where you can post questions that can be answered by other users or my mechanics
+ - Forum where you can post questions that can be answered by other users or mechanics
 
 Interested parties:
 > * Jacob Williams
