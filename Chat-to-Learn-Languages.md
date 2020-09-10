@@ -5,5 +5,6 @@ A person who would like to learn a language can connect with people from differe
 
 A certain amount of time will be free, but after some extend, the fee will be charged.
 
-Interested Individuals:
-1, DoHyeon Jeon
+### Interested Individuals
+1. DoHyeon Jeon
+2. Dillon Harris
