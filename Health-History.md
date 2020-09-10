@@ -11,3 +11,5 @@ Ultimately, **Health History** is meant to make doctor's visits easier and less 
    2. Chester Davison
    3. Tyler Larsen
    4. Morgan Hokanson
+   5. John Paul Andersen
+
