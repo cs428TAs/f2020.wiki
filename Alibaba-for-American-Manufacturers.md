@@ -6,3 +6,4 @@ Let's build this platform to connect entrepreneurs with American manufacturers a
 
 ### Interested Parties:
 1. Nate Hood
+2. Tyler Larsen
