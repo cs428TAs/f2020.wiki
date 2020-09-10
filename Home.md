@@ -45,7 +45,7 @@ After the deadline for proposals are in, students will put their names on lists 
 19  | [[A more subtle Ncage Chrome extension (for pranking friends)]]                   | 3
 20  | [[Shelf app]]                   | 3
 21  | [[Grocery Hawk]]                                  | 10
-22  | [[Collaboration Tool for Family Business]]        | 2
+22  | [[Collaboration Tool for Family Business]]        | 3
 22  | [[Sheet Music Transcription Application]]         | 2
 23  | [[Simple .io Game]]         | 2
 24  | [[3D Printer Sharing App (Uber for 3D printing)]]         | 5
