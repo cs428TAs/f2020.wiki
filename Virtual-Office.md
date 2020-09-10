@@ -23,3 +23,4 @@ This would be a web-based solution
 
 ### Interested Parties
 1. Nate Hood
+2. Jacob Stern
