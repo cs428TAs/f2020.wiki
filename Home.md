@@ -40,7 +40,7 @@ After the deadline for proposals are in, students will put their names on lists 
 14  | [[Chore Chart]]                                   | 4
 15  | [[Friend Finder]]                                 | 2
 16  | [[Vehicle Maintenance Tracker]]                   | 6
-17  | [[Trusted Vehicle Inspections; an effort to reduce car repair scams]]                   | 2
+17  | [[Trusted Vehicle Inspections; an effort to reduce car repair scams]]                   | 3
 18  | [[A minecraft mod of some sort]]                   | 2
 19  | [[A more subtle Ncage Chrome extension (for pranking friends)]]                   | 3
 20  | [[Shelf app]]                   | 3
@@ -48,12 +48,12 @@ After the deadline for proposals are in, students will put their names on lists 
 22  | [[Collaboration Tool for Family Business]]        | 3
 22  | [[Sheet Music Transcription Application]]         | 2
 23  | [[Simple .io Game]]         | 2
-24  | [[3D Printer Sharing App (Uber for 3D printing)]]         | 6
+24  | [[3D Printer Sharing App (Uber for 3D printing)]]         | 7
 25  | [Hot Dog / Not Hot Dog ](https://github.com/cs428TAs/f2020/wiki/Hot-Dog---Not-Hot-Dog)                   | 0
 25  | [A simple texting app for Android](https://github.com/cs428TAs/f2020/wiki/A-simple-texting-app-for-Android) | 2
 26  | [A clean homework management app for Android](https://github.com/cs428TAs/f2020/wiki/A-clean-homework-management-app-for-Android) | 2
 27  | [The Weasleys' Magic Clock](https://github.com/cs428TAs/f2020/wiki/The-Weasleys'-Magic-Clock) | 3
-28  | [Golf Caddy & GPS](https://github.com/cs428TAs/f2020/wiki/Golf-Caddy-&-GPS) | 2
+28  | [Golf Caddy & GPS](https://github.com/cs428TAs/f2020/wiki/Golf-Caddy-&-GPS) | 3
 29  | [Mentor Finders Business](https://github.com/cs428TAs/f2020/wiki/Mentor-Finders) | 1
 30  | [Alibaba For American Manufacturers](https://github.com/cs428TAs/f2020/wiki/Alibaba-for-American-Manufacturers) | 2
 31  | [Virtual Office Covid-19 Solution](https://github.com/cs428TAs/f2020/wiki/Virtual-Office) | 3
