@@ -4,3 +4,4 @@ Interested parties:
 > * Jacob Williams
 > * Tyler Larsen
 > * DoHyeon Jeon
+> * Nathaniel Mitchell
