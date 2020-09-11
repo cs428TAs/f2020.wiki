@@ -58,6 +58,7 @@ After the deadline for proposals are in, students will put their names on lists 
 30  | [Alibaba For American Manufacturers](https://github.com/cs428TAs/f2020/wiki/Alibaba-for-American-Manufacturers) | 2
 31  | [Virtual Office Covid-19 Solution](https://github.com/cs428TAs/f2020/wiki/Virtual-Office) | 3
 32  | [Chat to Learn Languages](https://github.com/cs428TAs/f2020/wiki/Chat-to-Learn-Languages) | 1
+33  | [Forklift](https://github.com/cs428TAs/f2020/wiki/Forklift) | 3
 Notes
 
 1 You may wish to copy the proposal example. You will need a list of interested individuals at the bottom of the page.
