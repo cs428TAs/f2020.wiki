@@ -39,10 +39,10 @@ After the deadline for proposals are in, students will put their names on lists 
 13  | [[DNS Analytics Viewer]]                          | 2
 14  | [[Chore Chart]]                                   | 6
 15  | [[Friend Finder]]                                 | 3
-16  | [[Vehicle Maintenance Tracker]]                   | 6
+16  | [[Vehicle Maintenance Tracker]]                   | 7
 17  | [[Trusted Vehicle Inspections; an effort to reduce car repair scams]]                   | 3
 18  | [[A minecraft mod of some sort]]                   | 2
-19  | [[A more subtle Ncage Chrome extension (for pranking friends)]]                   | 3
+19  | [[A more subtle Ncage Chrome extension (for pranking friends)]]                   | 4
 20  | [[Shelf app]]                   | 3
 21  | [[Grocery Hawk]]                                  | 10
 22  | [[Collaboration Tool for Family Business]]        | 3
