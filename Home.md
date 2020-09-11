@@ -37,7 +37,7 @@ After the deadline for proposals are in, students will put their names on lists 
 11  | [[Chef's Pal]]                                    | 5
 12  | [Stream Esports Stats Counter](https://github.com/cs428TAs/f2020/wiki/Stream-Esports-Stat-Counter)                  | 2
 13  | [[DNS Analytics Viewer]]                          | 2
-14  | [[Chore Chart]]                                   | 4
+14  | [[Chore Chart]]                                   | 5
 15  | [[Friend Finder]]                                 | 2
 16  | [[Vehicle Maintenance Tracker]]                   | 6
 17  | [[Trusted Vehicle Inspections; an effort to reduce car repair scams]]                   | 3
@@ -52,7 +52,7 @@ After the deadline for proposals are in, students will put their names on lists 
 25  | [Hot Dog / Not Hot Dog ](https://github.com/cs428TAs/f2020/wiki/Hot-Dog---Not-Hot-Dog)                   | 0
 25  | [A simple texting app for Android](https://github.com/cs428TAs/f2020/wiki/A-simple-texting-app-for-Android) | 2
 26  | [A clean homework management app for Android](https://github.com/cs428TAs/f2020/wiki/A-clean-homework-management-app-for-Android) | 2
-27  | [The Weasleys' Magic Clock](https://github.com/cs428TAs/f2020/wiki/The-Weasleys'-Magic-Clock) | 3
+27  | [The Weasleys' Magic Clock](https://github.com/cs428TAs/f2020/wiki/The-Weasleys'-Magic-Clock) | 4
 28  | [Golf Caddy & GPS](https://github.com/cs428TAs/f2020/wiki/Golf-Caddy-&-GPS) | 3
 29  | [Mentor Finders Business](https://github.com/cs428TAs/f2020/wiki/Mentor-Finders) | 1
 30  | [Alibaba For American Manufacturers](https://github.com/cs428TAs/f2020/wiki/Alibaba-for-American-Manufacturers) | 2
