@@ -38,7 +38,7 @@ After the deadline for proposals are in, students will put their names on lists 
 12  | [Stream Esports Stats Counter](https://github.com/cs428TAs/f2020/wiki/Stream-Esports-Stat-Counter)                  | 2
 13  | [[DNS Analytics Viewer]]                          | 2
 14  | [[Chore Chart]]                                   | 6
-15  | [[Friend Finder]]                                 | 2
+15  | [[Friend Finder]]                                 | 3
 16  | [[Vehicle Maintenance Tracker]]                   | 6
 17  | [[Trusted Vehicle Inspections; an effort to reduce car repair scams]]                   | 3
 18  | [[A minecraft mod of some sort]]                   | 2
