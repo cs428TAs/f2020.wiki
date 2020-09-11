@@ -52,13 +52,12 @@ After the deadline for proposals are in, students will put their names on lists 
 25  | [Hot Dog / Not Hot Dog ](https://github.com/cs428TAs/f2020/wiki/Hot-Dog---Not-Hot-Dog)                   | 0
 25  | [A simple texting app for Android](https://github.com/cs428TAs/f2020/wiki/A-simple-texting-app-for-Android) | 3
 26  | [A clean homework management app for Android](https://github.com/cs428TAs/f2020/wiki/A-clean-homework-management-app-for-Android) | 2
-27  | [The Weasleys' Magic Clock](https://github.com/cs428TAs/f2020/wiki/The-Weasleys'-Magic-Clock) | 4
-28  | [Golf Caddy & GPS](https://github.com/cs428TAs/f2020/wiki/Golf-Caddy-&-GPS) | 3
-29  | [Mentor Finders Business](https://github.com/cs428TAs/f2020/wiki/Mentor-Finders) | 1
-30  | [Alibaba For American Manufacturers](https://github.com/cs428TAs/f2020/wiki/Alibaba-for-American-Manufacturers) | 2
-31  | [Virtual Office Covid-19 Solution](https://github.com/cs428TAs/f2020/wiki/Virtual-Office) | 4
-32  | [Chat to Learn Languages](https://github.com/cs428TAs/f2020/wiki/Chat-to-Learn-Languages) | 1
-33  | [Forklift](https://github.com/cs428TAs/f2020/wiki/Forklift) | 3 (Closed)
+27  | [Golf Caddy & GPS](https://github.com/cs428TAs/f2020/wiki/Golf-Caddy-&-GPS) | 3
+28  | [Mentor Finders Business](https://github.com/cs428TAs/f2020/wiki/Mentor-Finders) | 1
+29  | [Alibaba For American Manufacturers](https://github.com/cs428TAs/f2020/wiki/Alibaba-for-American-Manufacturers) | 2
+30  | [Virtual Office Covid-19 Solution](https://github.com/cs428TAs/f2020/wiki/Virtual-Office) | 4
+31  | [Chat to Learn Languages](https://github.com/cs428TAs/f2020/wiki/Chat-to-Learn-Languages) | 1
+32  | [Forklift](https://github.com/cs428TAs/f2020/wiki/Forklift) | 3 (Closed)
 Notes
 
 1 You may wish to copy the proposal example. You will need a list of interested individuals at the bottom of the page.
