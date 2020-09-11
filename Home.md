@@ -50,7 +50,7 @@ After the deadline for proposals are in, students will put their names on lists 
 23  | [[Simple .io Game]]         | 2
 24  | [[3D Printer Sharing App (Uber for 3D printing)]]         | 7
 25  | [Hot Dog / Not Hot Dog ](https://github.com/cs428TAs/f2020/wiki/Hot-Dog---Not-Hot-Dog)                   | 0
-25  | [A simple texting app for Android](https://github.com/cs428TAs/f2020/wiki/A-simple-texting-app-for-Android) | 2
+25  | [A simple texting app for Android](https://github.com/cs428TAs/f2020/wiki/A-simple-texting-app-for-Android) | 3
 26  | [A clean homework management app for Android](https://github.com/cs428TAs/f2020/wiki/A-clean-homework-management-app-for-Android) | 2
 27  | [The Weasleys' Magic Clock](https://github.com/cs428TAs/f2020/wiki/The-Weasleys'-Magic-Clock) | 4
 28  | [Golf Caddy & GPS](https://github.com/cs428TAs/f2020/wiki/Golf-Caddy-&-GPS) | 3
