@@ -3,4 +3,5 @@ We all start projects that we never finish, here we will build an application th
 ## Interested Individuals
 
 1. Brian Carter
-2, DoHyeon Jeon
+2. DoHyeon Jeon
+3. Nathaniel Mitchell
