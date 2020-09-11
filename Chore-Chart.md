@@ -5,3 +5,4 @@ This **Chore Chart** (name pending) app would allow a parent to enter all the ch
 ### Interested Individuals:
 1. Nate Barlow
 2. Tyler Larsen
+3. Joseph Schafer
