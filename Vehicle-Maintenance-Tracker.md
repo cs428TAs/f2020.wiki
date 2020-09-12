@@ -18,3 +18,4 @@ Interested parties:
 > * Jason Cannon
 > * Dillon Harris
 > * Nate Barlow
+> * Joseph Schafer
