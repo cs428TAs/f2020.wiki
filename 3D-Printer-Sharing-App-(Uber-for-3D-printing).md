@@ -19,3 +19,4 @@ Technologies:
 4. Tyler Larsen
 5. Ryan West
 6. Brian Carter
+7. Nathan Nelson
