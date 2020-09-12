@@ -18,3 +18,4 @@ Technologies:
 3. John Paul Andersen
 4. Tyler Larsen
 5. Ryan West
+6. Brian Carter
