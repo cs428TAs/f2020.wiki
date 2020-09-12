@@ -9,3 +9,4 @@ Interested:
 * Brian Carter
 * Thomas Visser
 * Joseph Schafer
+* Nathan Nelson
