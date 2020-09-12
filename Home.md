@@ -31,7 +31,7 @@ After the deadline for proposals are in, students will put their names on lists 
 5   | [[Health History]]                                | 3
 6   | [[Chef's Pal]]                                    | 0
 7   | [[Chore Chart]]                                   | 0
-8   | [[Vehicle Maintenance Tracker]]                   | 0
+8   | [[Vehicle Maintenance Tracker]]                   | 1
 9   | [[A more subtle Ncage Chrome extension (for pranking friends)]]                   | 3
 10  | [[3D Printer Sharing App (Uber for 3D printing)]]         | 3
 11  | [Virtual Office Covid-19 Solution](https://github.com/cs428TAs/f2020/wiki/Virtual-Office) | 0
