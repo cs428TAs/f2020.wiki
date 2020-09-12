@@ -24,39 +24,18 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
-1   | [[Joseph's Proposal Example]]                     | 2
-2   | [[Frasgird]]                                      | 1
-3   | [[Project Planner App]]                           | 3
-4   | [[Train Your Item (Video Game)]]                  | 1
 5   | [[Career Coaching Platform]]                      | 2 (Closed)
 6   | [[Assisted Living Home Care App]]                 | 6
 7   | [[Carbon Footprint Reduction Game]]               | 7
 8   | [[Event planning app]]                            | 8
 9   | [[Health History]]                                | 5
-10  | [[Carpet Inventory Backend]]                      | 2
 11  | [[Chef's Pal]]                                    | 5
-12  | [Stream Esports Stats Counter](https://github.com/cs428TAs/f2020/wiki/Stream-Esports-Stat-Counter)                  | 2
-13  | [[DNS Analytics Viewer]]                          | 2
 14  | [[Chore Chart]]                                   | 6
-15  | [[Friend Finder]]                                 | 3
 16  | [[Vehicle Maintenance Tracker]]                   | 7
-17  | [[Trusted Vehicle Inspections; an effort to reduce car repair scams]]                   | 3
-18  | [[A minecraft mod of some sort]]                   | 2
 19  | [[A more subtle Ncage Chrome extension (for pranking friends)]]                   | 4
-20  | [[Shelf app]]                   | 3
 21  | [[Grocery Hawk]]                                  | 10
-22  | [[Collaboration Tool for Family Business]]        | 3
-22  | [[Sheet Music Transcription Application]]         | 2
-23  | [[Simple .io Game]]         | 2
 24  | [[3D Printer Sharing App (Uber for 3D printing)]]         | 7
-25  | [Hot Dog / Not Hot Dog ](https://github.com/cs428TAs/f2020/wiki/Hot-Dog---Not-Hot-Dog)                   | 0
-25  | [A simple texting app for Android](https://github.com/cs428TAs/f2020/wiki/A-simple-texting-app-for-Android) | 3
-26  | [A clean homework management app for Android](https://github.com/cs428TAs/f2020/wiki/A-clean-homework-management-app-for-Android) | 2
-27  | [Golf Caddy & GPS](https://github.com/cs428TAs/f2020/wiki/Golf-Caddy-&-GPS) | 3
-28  | [Mentor Finders Business](https://github.com/cs428TAs/f2020/wiki/Mentor-Finders) | 1
-29  | [Alibaba For American Manufacturers](https://github.com/cs428TAs/f2020/wiki/Alibaba-for-American-Manufacturers) | 2
 30  | [Virtual Office Covid-19 Solution](https://github.com/cs428TAs/f2020/wiki/Virtual-Office) | 4
-31  | [Chat to Learn Languages](https://github.com/cs428TAs/f2020/wiki/Chat-to-Learn-Languages) | 1
 32  | [Forklift](https://github.com/cs428TAs/f2020/wiki/Forklift) | 3 (Closed)
 Notes
 
