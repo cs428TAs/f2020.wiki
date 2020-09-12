@@ -28,7 +28,7 @@ After the deadline for proposals are in, students will put their names on lists 
 2   | [[Assisted Living Home Care App]]                 | 2
 3   | [[Carbon Footprint Reduction Game]]               | 4
 4   | [[Event planning app]]                            | 2
-5   | [[Health History]]                                | 3
+5   | [[Health History]]                                | 4
 6   | [[Chef's Pal]]                                    | 0
 7   | [[Chore Chart]]                                   | 1
 8   | [[Vehicle Maintenance Tracker]]                   | 1
