@@ -8,3 +8,4 @@ The end product would be a Chrome extension that anyone could download and insta
 Interested:
 * Brian Carter
 * Thomas Visser
+* Joseph Schafer
