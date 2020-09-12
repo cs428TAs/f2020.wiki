@@ -24,19 +24,19 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
-5   | [[Career Coaching Platform]]                      | 2 (Closed)
-6   | [[Assisted Living Home Care App]]                 | 6
-7   | [[Carbon Footprint Reduction Game]]               | 7
-8   | [[Event planning app]]                            | 8
-9   | [[Health History]]                                | 5
-11  | [[Chef's Pal]]                                    | 5
-14  | [[Chore Chart]]                                   | 6
-16  | [[Vehicle Maintenance Tracker]]                   | 7
-19  | [[A more subtle Ncage Chrome extension (for pranking friends)]]                   | 4
-21  | [[Grocery Hawk]]                                  | 10
-24  | [[3D Printer Sharing App (Uber for 3D printing)]]         | 7
-30  | [Virtual Office Covid-19 Solution](https://github.com/cs428TAs/f2020/wiki/Virtual-Office) | 4
-32  | [Forklift](https://github.com/cs428TAs/f2020/wiki/Forklift) | 3 (Closed)
+1   | [[Grocery Hawk]]                                  | 10
+2   | [[Assisted Living Home Care App]]                 | 6
+3   | [[Carbon Footprint Reduction Game]]               | 7
+4   | [[Event planning app]]                            | 8
+5   | [[Health History]]                                | 5
+6   | [[Chef's Pal]]                                    | 5
+7   | [[Chore Chart]]                                   | 6
+8   | [[Vehicle Maintenance Tracker]]                   | 7
+9   | [[A more subtle Ncage Chrome extension (for pranking friends)]]                   | 4
+10  | [[3D Printer Sharing App (Uber for 3D printing)]]         | 7
+11  | [Virtual Office Covid-19 Solution](https://github.com/cs428TAs/f2020/wiki/Virtual-Office) | 4
+12  | [[Career Coaching Platform]]                      | 2 (Closed)
+13  | [Forklift](https://github.com/cs428TAs/f2020/wiki/Forklift) | 3 (Closed)
 Notes
 
 1 You may wish to copy the proposal example. You will need a list of interested individuals at the bottom of the page.
