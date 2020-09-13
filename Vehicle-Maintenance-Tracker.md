@@ -19,3 +19,4 @@ Interested parties:
 > * Dillon Harris
 > * Nate Barlow
 > * Joseph Schafer
+> * Caleb Lewis
