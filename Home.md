@@ -25,13 +25,13 @@ After the deadline for proposals are in, students will put their names on lists 
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
 1   | [[Grocery Hawk]]                                  | 2
-2   | [[Assisted Living Home Care App]]                 | 3
+2   | [[Assisted Living Home Care App]]                 | 4
 3   | [[Carbon Footprint Reduction Game]]               | 5
 4   | [[Event planning app]]                            | 3
 5   | [[Health History]]                                | 6
 6   | [[Chef's Pal]]                                    | 1
 7   | [[Chore Chart]]                                   | 2
-8   | [[Vehicle Maintenance Tracker]]                   | 3
+8   | [[Vehicle Maintenance Tracker]]                   | 4
 9   | [[A more subtle Ncage Chrome extension (for pranking friends)]]                   | 4
 10  | [[3D Printer Sharing App (Uber for 3D printing)]]         | 8
 11  | [Virtual Office Covid-19 Solution 👍](https://github.com/cs428TAs/f2020/wiki/Virtual-Office) | 1 
