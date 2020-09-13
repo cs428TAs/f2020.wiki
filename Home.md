@@ -33,7 +33,7 @@ After the deadline for proposals are in, students will put their names on lists 
 7   | [[Chore Chart]]                                   | 1
 8   | [[Vehicle Maintenance Tracker]]                   | 3
 9   | [[A more subtle Ncage Chrome extension (for pranking friends)]]                   | 4
-10  | [[3D Printer Sharing App (Uber for 3D printing)]]         | 7
+10  | [[3D Printer Sharing App (Uber for 3D printing)]]         | 8
 11  | [Virtual Office Covid-19 Solution 👍](https://github.com/cs428TAs/f2020/wiki/Virtual-Office) | 2 
 12  | [[Career Coaching Platform]]                      | 2 (Closed)
 13  | [Forklift](https://github.com/cs428TAs/f2020/wiki/Forklift) | 3 (Closed)
