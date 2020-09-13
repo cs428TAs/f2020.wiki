@@ -30,7 +30,7 @@ After the deadline for proposals are in, students will put their names on lists 
 4   | [[Event planning app]]                            | 3
 5   | [[Health History]]                                | 6
 6   | [[Chef's Pal]]                                    | 1
-7   | [[Chore Chart]]                                   | 2
+7   | [[Chore Chart]]                                   | 4
 8   | [[Vehicle Maintenance Tracker]]                   | 4
 9   | [[A more subtle Ncage Chrome extension (for pranking friends)]]                   | 4
 10  | [[3D Printer Sharing App (Uber for 3D printing)]]         | 8
