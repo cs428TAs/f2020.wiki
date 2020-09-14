@@ -29,11 +29,11 @@ After the deadline for proposals are in, students will put their names on lists 
 3   | [[Carbon Footprint Reduction Game]]               | 5
 4   | [[Event planning app]]                            | 3
 5   | [[Health History]]                                | 7
-6   | [[Chef's Pal]]                                    | 2
+6   | [[Chef's Pal]]                                    | 3
 7   | [[Chore Chart]]                                   | 4
 8   | [[Vehicle Maintenance Tracker]]                   | 4
 9   | [[A more subtle Ncage Chrome extension (for pranking friends)]]                   | 5
-10  | [[3D Printer Sharing App (Uber for 3D printing)]]         | 8
+10  | [[3D Printer Sharing App (Uber for 3D printing)]]         | 10
 11  | [Virtual Office Covid-19 Solution 👍](https://github.com/cs428TAs/f2020/wiki/Virtual-Office) | 2 
 12  | [[Career Coaching Platform]]                      | 2 (Closed)
 13  | [Forklift](https://github.com/cs428TAs/f2020/wiki/Forklift) | 3 (Closed)
