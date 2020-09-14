@@ -27,9 +27,9 @@ After the deadline for proposals are in, students will put their names on lists 
 1   | [[Grocery Hawk]]                                  | 0
 2   | [[Assisted Living Home Care App]]                 | 3
 3   | [[Carbon Footprint Reduction Game]]               | 2
-4   | [[Event planning app]]                            | 3
+4   | [[Event planning app]]                            | 8
 5   | [[Health History]]                                | 6
-6   | [[Chef's Pal]]                                    | 1
+6   | [[Chef's Pal]]                                    | 6
 7   | [[Chore Chart]]                                   | 1
 8   | [[Vehicle Maintenance Tracker]]                   | 2
 9   | [[A more subtle Ncage Chrome extension (for pranking friends)]]                   | 3
