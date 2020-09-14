@@ -3,10 +3,7 @@
 Interested Students:
 > * Sam Hopkins
 > * Morgan Hokanson
-> * Josiah Saunders
-> * Jacob Williams
-> * Tyler Larsen
-> * Nate Barlow
+> * Justin Miller
 > * DoHyeon Jeon
 > * Nathaniel Mitchell
 
