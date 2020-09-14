@@ -24,11 +24,11 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
-1   | [[Grocery Hawk]]                                  | 2
-2   | [[Assisted Living Home Care App]]                 | 4
+1   | [[Grocery Hawk]]                                  | 3
+2   | [[Assisted Living Home Care App]]                 | 5
 3   | [[Carbon Footprint Reduction Game]]               | 5
 4   | [[Event planning app]]                            | 3
-5   | [[Health History]]                                | 6
+5   | [[Health History]]                                | 7
 6   | [[Chef's Pal]]                                    | 1
 7   | [[Chore Chart]]                                   | 4
 8   | [[Vehicle Maintenance Tracker]]                   | 4
