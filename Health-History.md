@@ -14,4 +14,5 @@ Ultimately, **Health History** is meant to make doctor's visits easier and less 
    5. John Paul Andersen
    6. Talia Cook
    7. Zack Mortensen
+   8. Sam Hopkins
 
