@@ -12,7 +12,7 @@ Platform:
 Technologies:
  Any
 
-### Interested Parties
+### The Team
 1. Dillon Harris
 2. Nate Hood
 3. Brian Carter
