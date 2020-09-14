@@ -27,7 +27,7 @@ After the deadline for proposals are in, students will put their names on lists 
 1   | [[Grocery Hawk]]                                  | 0
 2   | [[Assisted Living Home Care App]]                 | 0
 3   | [[Carbon Footprint Reduction Game]]               | 0
-4   | [[Event planning app]]                            | 0
+4   | [[Event planning app]]                            | 1
 5   | [[Health History]]                                | 0
 6   | [[Chef's Pal]]                                    | 0
 7   | [[Chore Chart]]                                   | 0
