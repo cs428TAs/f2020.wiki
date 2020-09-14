@@ -5,14 +5,8 @@ Families can also post their needs such as hours per day, days per week, special
 
 Both providers and families can leave reviews for each other.  With the cost of assisted living facilities on the rise, this application will allow the elderly to remain in the comfort of their own homes while still receiving the care they need.
 
-## Interested Individuals
+## Individuals Working on this project
 1. Chester Davison
 2. Josiah Saunders
-3. Tyler Larsen
-4. Caleb Lewis
-5. Tess Mika
-6. Nate Hood
-7. Nathan Nelson
-8. Travis Bradshaw
-9. Zack Mortensen
-10. Ryan West
+3. Travis Bradshaw
+4. Ryan West
