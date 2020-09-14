@@ -29,7 +29,7 @@ After the deadline for proposals are in, students will put their names on lists 
 3   | [[Carbon Footprint Reduction Game]]               | 5
 4   | [[Event planning app]]                            | 3
 5   | [[Health History]]                                | 7
-6   | [[Chef's Pal]]                                    | 1
+6   | [[Chef's Pal]]                                    | 2
 7   | [[Chore Chart]]                                   | 4
 8   | [[Vehicle Maintenance Tracker]]                   | 4
 9   | [[A more subtle Ncage Chrome extension (for pranking friends)]]                   | 5
