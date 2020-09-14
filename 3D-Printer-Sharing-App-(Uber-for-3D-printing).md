@@ -15,10 +15,4 @@ Technologies:
 ### Interested Parties
 1. Dillon Harris
 2. Nate Hood
-3. John Paul Andersen
-4. Tyler Larsen
-5. Ryan West
-6. Brian Carter
-7. Nathan Nelson
-8. Jacson Tenney
-9. Justin Miller
+3. Brian Carter
