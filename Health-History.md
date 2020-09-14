@@ -6,13 +6,9 @@ _Example scenario: Tim just crashed into another skier on the slope and tore his
 
 Ultimately, **Health History** is meant to make doctor's visits easier and less stressful while also helping doctor's have all the information that they need to better provide the care you need.
 
-### Interested Individuals
+### The Team
    1. Tess Mika
-   2. Chester Davison
-   3. Tyler Larsen
-   4. Morgan Hokanson
-   5. John Paul Andersen
-   6. Talia Cook
-   7. Zack Mortensen
-   8. Sam Hopkins
+   2. John Paul Andersen
+   3. Zack Mortensen
+   4. Jacob Davis
 
