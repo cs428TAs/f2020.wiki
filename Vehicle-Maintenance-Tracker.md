@@ -11,17 +11,7 @@ Additional features that could be added time permitting (feel free to add to thi
  - Place where people can find a list of vehicles that fit certain search criteria
  - Forum where you can post questions that can be answered by other users or mechanics
 
-Interested parties:
-> * Jacob Williams
-> * Tyler Larsen
-> * Thomas Visser
-> * Jason Cannon
-> * Dillon Harris
-> * Nate Barlow
-> * Joseph Schafer
-> * Caleb Lewis
-
-Post in-class vote:
+Finalized Team:
 > * Tyler Larsen
 > * Jacob Williams
 > * Jason Cannon
