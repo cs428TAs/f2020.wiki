@@ -22,10 +22,10 @@ Interested parties:
 > * Caleb Lewis
 
 Post in-class vote:
-Tyler Larsen
-Jacob Williams
-Jason Cannon
-Caleb Lewis
-Jared Rossberg
-Spencer Chavez
+> * Tyler Larsen
+> * Jacob Williams
+> * Jason Cannon
+> * Caleb Lewis
+> * Jared Rossberg
+> * Spencer Chavez
 
