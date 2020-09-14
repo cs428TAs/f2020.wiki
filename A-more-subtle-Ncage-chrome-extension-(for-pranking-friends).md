@@ -5,8 +5,8 @@ The problem is, people quickly realize that something's up and the joke doesn't 
 If we have time, we could even add extra libraries of alternative images. Toilets, bananas, Justin Beiber, burritos, whatever.
 The end product would be a Chrome extension that anyone could download and install to prank their friends.
 
-Interested:
-* Brian Carter
+Team:
+* Riley Parish
 * Joseph Schafer
 * Nathan Nelson
 * Wyatt Houston
