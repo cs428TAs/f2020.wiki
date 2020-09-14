@@ -5,3 +5,4 @@ Interested parties:
 > * Tyler Larsen
 > * DoHyeon Jeon
 > * Nathaniel Mitchell
+> * Jared Rossberg
