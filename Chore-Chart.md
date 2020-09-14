@@ -7,3 +7,4 @@ This **Chore Chart** (name pending) app would allow a parent to enter all the ch
 2. Tyler Larsen
 3. Joseph Schafer
 4. Wyatt Houston
+5. Talia Cook
