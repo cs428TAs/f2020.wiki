@@ -1,6 +1,6 @@
 # Event Planning App
 
-Interested Students:
+Group Members:
 > * Sam Hopkins
 > * Morgan Hokanson
 > * Justin Miller
