@@ -1,9 +1,10 @@
 ![](https://i.pinimg.com/originals/4a/43/2a/4a432a40da30f50b98aa5549e5ad55f6.jpg)
-There's a Chrome extension called "Ncage." The idea is that you enable it on a friend's browser and for as long as it's enabled, it will replace all images on news feeds, social media, shopping sites, etc., with pictures and GIFs of Nicholas Cage. It's hilarious (go try it out if you haven't seen it before).
+
+There's an existing Chrome extension called "Ncage." The idea is that you enable it on a friend's browser and for as long as it's enabled, it will replace all images on news feeds, social media, shopping sites, etc., with pictures and GIFs of Nicholas Cage. It's hilarious (go try it out if you haven't seen it before).
 
 The problem is, people quickly realize that something's up and the joke doesn't last long. I think it would be funny to make a similar Chrome extension, but one that has a configurable level of intensity. The user can opt for a less aggressive replacement of images; say 1/10 images would be replaced rather than all of them. That way, it could be months before the victim catches on. They'll just start seeing a whole lot more Nicholas Cage than they're accustomed to.
 
-If we have time, we could even add extra libraries of alternative images. Toilets, bananas, Justin Beiber, burritos, whatever.
+If we have time, we could even add extra libraries of alternative images. Toilets, bananas, Justin Beiber, burritos, whatever. We could even set up additional rules, like text replacement, random rickrolling, or whatever else we can think of.
 The end product would be a Chrome extension that anyone could download and install to prank their friends.
 
 Team:
