@@ -27,12 +27,8 @@ Trying to gamify being environmentally friendly. You start with level 1 of vario
 * Link to daily environment article
 * Link to partners for rewards
 
-### Interested Individuals
+### Team Members
 * Jacob Stern
-* Tyler Larsen
 * Thomas Visser
 * Nate Barlow
-* Dillon Harris
-* Tess Mika
-* Travis Bradshaw
 * Talia Cook
