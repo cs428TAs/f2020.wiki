@@ -7,6 +7,5 @@ Both providers and families can leave reviews for each other.  With the cost of 
 
 ## Individuals Working on this project
 1. Chester Davison
-2. Josiah Saunders
-3. Travis Bradshaw
-4. Ryan West
+2. Travis Bradshaw
+3. Ryan West
