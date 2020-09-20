@@ -11,8 +11,8 @@ This will begin as an open source project for free use for whomever wants to use
 Information will be private to each group
 
 ## Technical
-* We will use Vue as the front end framework, with javascript
-* Javascript Backend using node
+* Front end: Vue framework with javascript
+* Back end: Javascript using node
 * MongoDB for the NoSQL Database
 * MySQL for the SQL Database
 
