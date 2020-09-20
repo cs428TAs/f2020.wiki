@@ -16,5 +16,5 @@ Information will be private to each group
 * MongoDB for the NoSQL Database
 * MySQL for the SQL Database
 
-##Git repository link
+## Git repository link
 https://github.com/mcsederberg/fall2020
