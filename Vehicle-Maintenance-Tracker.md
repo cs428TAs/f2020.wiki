@@ -18,6 +18,9 @@ Finalized Team:
 > * Jared Rossberg
 > * Spencer Chavez
 
+## Org Chart
+
+
 ## Roles and Responsibilities
 
 ### Chief Architect (Jared Rossberg)
