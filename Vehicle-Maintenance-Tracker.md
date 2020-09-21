@@ -18,3 +18,35 @@ Finalized Team:
 > * Jared Rossberg
 > * Spencer Chavez
 
+## Roles and Responsibilities
+
+### Chief Architect (Jared Rossberg)
+- Define API contract between frontend and backend
+- Help with programming where needed (probably backend)
+- Standard code practices
+- Ultimate decision-maker on tooling
+
+### Product Manager (Tyler Larsen)
+- Product specifications
+- QA: oversees unit tests and writes integration tests
+- Reporting and team communication
+
+### Front End 1 (Jacob Williams)
+- In charge of Vue pages
+- Write the client that will communicate with the backend
+
+### Front End 2 (Spencer Chavez)
+- In charge of Vue components
+
+### Backend 1 (Caleb Lewis)
+- Main Spring Boot guy
+
+### Backend 2 (Jason Cannon)
+- Database Administrator
+- Oversees AWS stuff
+
+## MVP
+- Authentication
+- Home Page: dashboard
+- Add Vehicles Page
+- Send emails (notification based on default values)
