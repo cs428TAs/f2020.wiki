@@ -14,7 +14,4 @@ Chief Architect - Brian Carter
 
 Chief Developer - Nate Hood
 * Work with Project Manager to ensure designs match the overall project vision
-* Conceptualize the following for implementation:
-* Level design (enemies, obstacles, puzzles, music)
-* Enemy design (stats, attacks, movement)
-* Player design (controls, stats, attacks, movement, abilities)
+* Conceptualize the website layout through wireframes and color mockups
