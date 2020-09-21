@@ -18,6 +18,9 @@ Finalized Team:
 > * Jared Rossberg
 > * Spencer Chavez
 
+## Status Reports
+1. [26 September 2020](https://docs.google.com/spreadsheets/d/1Yl4-ndZQR0wWsqRNZ13VY2hCiL1TMOiNAbVVwKPsC0o/edit?usp=sharing)
+
 ## Org Chart
 
 
