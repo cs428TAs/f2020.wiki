@@ -23,20 +23,20 @@ Features expected (subject to change):
 
 These were some of my ideas as I was brainstorming what would need to be in an event planning application. This will most likely change!
 
-# Sam Hopkins - Project Manager
-> * Responsible for team logistics and hosting weekly meetings
-> * Creates and refines features for product
-> * Helps out with backend development when needed
+#### Sam Hopkins - Project Manager
+* Responsible for team logistics and hosting weekly meetings
+* Creates and refines features for product
+* Helps out with backend development when needed
 
-# Nathaniel Mitchell - Chief Architect
+#### Nathaniel Mitchell - Chief Architect
 
-# Josiah Saunders - UX/UI Designer
+#### Josiah Saunders - UX/UI Designer
 
-# Morgan Hokanson - Frontend Lead
+#### Morgan Hokanson - Frontend Lead
 
-# Jacson Tenney - Frontend Developer
+#### Jacson Tenney - Frontend Developer
 
-# Justin Miller - Frontend Developer
+#### Justin Miller - Frontend Developer
 
-# DoHyeon Jeon - Backend Lead
+#### DoHyeon Jeon - Backend Lead
 ***
