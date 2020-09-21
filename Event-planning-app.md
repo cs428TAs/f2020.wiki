@@ -4,6 +4,7 @@ Group Members:
 > * Sam Hopkins
 > * Morgan Hokanson
 > * Justin Miller
+> * Jacson Tenney
 > * DoHyeon Jeon
 > * Nathaniel Mitchell
 > * Josiah Saunders
