@@ -15,3 +15,5 @@ Chief Architect - Brian Carter
 Chief Developer - Nate Hood
 * Work with Project Manager to ensure designs match the overall project vision
 * Conceptualize the website layout through wireframes and color mockups
+* Ensure unit testing is written
+* Encourage proper MR etiquette 
