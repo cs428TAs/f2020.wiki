@@ -9,3 +9,23 @@ Both providers and families can leave reviews for each other.  With the cost of 
 1. Chester Davison
 2. Travis Bradshaw
 3. Ryan West
+
+## Org Chart
+![](https://i.ibb.co/Ms7CVPT/Org-Chart.jpg)
+
+## Roles and Responsibilities
+### Chief Architect - Chester Davison
+* Define API calls between frontend and backend
+* Define overall project specifications and architecture
+* Develop server
+
+### UI/UX Frontend Developer - Travis Bradshaw
+* Develop frontend client
+* Design user interface for client
+
+### Project Manager - Ryan West
+* Responsible for establishing team deadlines
+* Reports team's weekly progress
+* Hosting weekly meetings and taking meeting notes
+* Ensure team is communicating to coordinate efforts
+* Assist in developing server
