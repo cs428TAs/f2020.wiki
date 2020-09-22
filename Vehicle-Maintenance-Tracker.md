@@ -22,7 +22,7 @@ Finalized Team:
 1. [26 September 2020](https://docs.google.com/spreadsheets/d/1Yl4-ndZQR0wWsqRNZ13VY2hCiL1TMOiNAbVVwKPsC0o/edit?usp=sharing)
 
 ## Org Chart
-
+![](https://students.cs.byu.edu/~jacwilli/org_chart.jpeg)
 
 ## Roles and Responsibilities
 
