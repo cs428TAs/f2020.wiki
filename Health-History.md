@@ -18,7 +18,7 @@ Ultimately, **Health History** is meant to make doctor's visits easier and less 
 
 ## Roles
 **Project Manager - _Jacob Davis_**
-* Organize team communication (slack, meetings, etc.)
+* Organize team communication (slack, meetings, github, etc.)
 * Assign weekly tasks and ensure projects deadlines are met
 * Create weekly status report
 
