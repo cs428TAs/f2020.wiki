@@ -1,4 +1,5 @@
-[Team Organization](https://github.com/cs428TAs/f2020/wiki/3D-Printing-Team-Organization)
+[Team Organization Link](https://github.com/cs428TAs/f2020/wiki/3D-Printing-Team-Organization)
+
 Overview:
 3D printing has many applications and is a growing industry, one of the issues, however, is that not many people have access to a 3D printer.
 This is basically how it would work:
