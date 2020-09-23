@@ -36,7 +36,7 @@ These were some of my ideas as I was brainstorming what would need to be in an e
 
 #### Jacson Tenney - Frontend Developer
 
-#### Justin Miller - Frontend Developer
+#### Justin Miller - Quality Assurance
 
 #### DoHyeon Jeon - Backend Lead
 ***
