@@ -1,10 +1,10 @@
 [Team Org Chart Link](https://app.lucidchart.com/invitations/accept/b14dc6f4-9752-498d-b638-cba1d55c5183)
 
-Project Manager - Dallin Harris
+Project Manager - Dillon Harris
 * Manage communication between individuals on project
 * Assign and review weekly tasks to individuals as needed to assure that the project stays on schedule
-* Determine stylistic choices such as story, general gameplay style, art design, sound design, etc. to meet potential customer needs or wants
-* Work with all other members to prioritize features and gameplay elements
+* Maintain the vision for the overall project
+* Work with all other members to prioritize features and deliverables
 
 Chief Architect - Brian Carter
 * Organize project structure, including but not limited to directories, game layers, and files
