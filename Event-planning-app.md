@@ -33,6 +33,10 @@ These were some of my ideas as I was brainstorming what would need to be in an e
 #### Josiah Saunders - UX/UI Designer
 
 #### Morgan Hokanson - Frontend Lead
+* Collaborate with the UX designer to guarantee that the frontend is fulfilling the designs
+* Manage other frontend developers to ensure that tasks are getting done
+* Take lead on all frontend code reviews
+* Contribute to developing the frontend 
 
 #### Jacson Tenney - Frontend Developer
 
