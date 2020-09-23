@@ -39,4 +39,8 @@ These were some of my ideas as I was brainstorming what would need to be in an e
 #### Justin Miller - Quality Assurance
 
 #### DoHyeon Jeon - Backend Lead
+
+
+![Team Role Structure](https://app.lucidchart.com/invitations/accept/74b56735-c283-4d48-b861-31b156dd51f5)
+
 ***
