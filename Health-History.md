@@ -1,3 +1,5 @@
+# Project Overview
+
 Every time you go to a doctor's office, they require that you fill out a health history and insurance information before they will see you. If you're going in for a checkup, it's not likely that you care to put your whole family health history in correctly (unless you are very up-to-date on all the family gossip and you can always remember what great Aunt Muriel said she suffered from). For those in emergency situations, filling out a form and waiting in line could seem near-impossible.
 
 **Health History** will be an app for users to fill out their health history exactly once and then it will provide a QR code to be used whenever a doctor's office would have had them fill out another paper form (which would just get entered into the computer by the front-desk person anyway). A user can also input their current insurance information, which the app will periodically remind them to update in case it changes. Immunizations can also be recorded and the user can be notified when they need to get a new immunization. For the average user, it's a simple mobile app. For doctor's offices, there's a web page for the doctor to look through and then update with whatever he observes and prescribes, creating a better health history for users than they would be able to maintain themselves.
@@ -6,9 +8,38 @@ _Example scenario: Tim just crashed into another skier on the slope and tore his
 
 Ultimately, **Health History** is meant to make doctor's visits easier and less stressful while also helping doctor's have all the information that they need to better provide the care you need.
 
-### The Team
+# Team Organization
    1. Tess Mika
    2. John Paul Andersen
    3. Zack Mortensen
    4. Jacob Davis
+
+## Organization Chart
+
+## Roles
+**Project Manager - _Jacob Davis_**
+* Organize team communication (slack, meetings, etc.)
+* Assign weekly tasks and ensure projects deadlines are met
+* Create weekly status report
+
+**Chief Architect - _Zack Mortensen_**
+* Design project structure and architecture
+* Define communication between applications
+
+**Quality Assurance - _John Paul Anderson_**
+* Establish and support testing and documentation guidelines for architecture and implementations
+* Develop testing tools to aid other developers
+* Regularly review code through pull requests
+
+**Patient App Develop - _Jacob Davis_**
+* Design UI/UX for android application
+* Implement application to specifications of chief architect
+
+**Doctor's Office Website Develop - _Tess Mika_**
+* Design UI/UX for website
+* Implement website to specifications of chief architect
+
+**Backend/DB Develop - _Zack Mortensen_**
+* Implement backend and DB to specifications of chief architect
+
 
