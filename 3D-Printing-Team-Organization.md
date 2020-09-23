@@ -1,4 +1,4 @@
-[Team Org Chart Link](https://app.lucidchart.com/invitations/accept/b14dc6f4-9752-498d-b638-cba1d55c5183)
+[Team Org Chart Link](https://github.com/dillonkh/test/blob/master/Screen%20Shot%202020-09-21%20at%203.59.07%20PM.png)
 
 Project Manager - Dillon Harris
 * Manage communication between individuals on project
