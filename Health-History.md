@@ -8,6 +8,10 @@ _Example scenario: Tim just crashed into another skier on the slope and tore his
 
 Ultimately, **Health History** is meant to make doctor's visits easier and less stressful while also helping doctor's have all the information that they need to better provide the care you need.
 
+# Status Reports
+[All Reports](https://drive.google.com/drive/folders/1RyF07bMNqGKjjci9pL3iJitzF0rTDEAV?usp=sharing)
+1. [9/26 Status Report (WIP)](https://drive.google.com/file/d/1j0iYPxHlY-XxJzXzHGcRd5SbNJiwkJz6/view?usp=sharing)
+
 # Team Organization
    1. Tess Mika
    2. John Paul Andersen
@@ -15,7 +19,9 @@ Ultimately, **Health History** is meant to make doctor's visits easier and less 
    4. Jacob Davis
 
 ## Organization Chart
-https://drive.google.com/file/d/11Z1FMUvRa4sGKSWWay2ifROtQvvT3urM/view?usp=sharing\
+<p align="center">
+  <img src="https://i.imgur.com/sEftT6s.png" alt="Org Chart" width="70%">
+</p>
 
 ## Roles
 **Project Manager - _Jacob Davis_**
