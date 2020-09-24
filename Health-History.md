@@ -15,6 +15,7 @@ Ultimately, **Health History** is meant to make doctor's visits easier and less 
    4. Jacob Davis
 
 ## Organization Chart
+![Health History Team Organization Chart](https://drive.google.com/file/d/11Z1FMUvRa4sGKSWWay2ifROtQvvT3urM/view?usp=sharing)
 
 ## Roles
 **Project Manager - _Jacob Davis_**
