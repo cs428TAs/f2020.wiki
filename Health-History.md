@@ -20,7 +20,7 @@ Ultimately, **Health History** is meant to make doctor's visits easier and less 
 
 ## Organization Chart
 <p align="center">
-  <img src="https://i.imgur.com/sEftT6s.png" alt="Org Chart" width="70%">
+  <img src="https://i.imgur.com/sEftT6s.png" alt="Org Chart" width="75%">
 </p>
 
 ## Roles
