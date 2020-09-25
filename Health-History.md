@@ -33,7 +33,7 @@ Ultimately, **Health History** is meant to make doctor's visits easier and less 
 * Design project structure and architecture
 * Define communication between applications
 
-**Quality Assurance - _John Paul Anderson_**
+**Quality Assurance - _John Paul Andersen_**
 * Establish and support testing and documentation guidelines for architecture and implementations
 * Develop testing tools to aid other developers
 * Regularly review code through pull requests
