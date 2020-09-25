@@ -9,6 +9,8 @@ Group Members:
 > * Nathaniel Mitchell
 > * Josiah Saunders
 
+[Source Code](https://github.com/Clotonervo/Event-Planner/)
+
 Ever need to plan an event? Like a party, wedding, maybe even a family reunion? Its hard to coordinate all the moving pieces that go into planning an event: location, time, what needs to be done, who needs to bring food, etc.
 
 The goal of this application would be to provide a collaborative app for those who want to coordinate party planning. This would have all the information on one page, that could be easily editable by those who are invited to the event. Now next time you need to know how to get to the family reunion out of state, you know exactly where to go!
@@ -29,8 +31,13 @@ These were some of my ideas as I was brainstorming what would need to be in an e
 * Helps out with backend development when needed
 
 #### Nathaniel Mitchell - Chief Architect
+* Coordinate and design interaction between frontend and backend
+* Design application architecture by understanding relationship between all working parts
+* Coordinate backend development
 
 #### Josiah Saunders - UX/UI Designer
+* Create mockups for frontend developers
+* Assist Morgan with frontend development
 
 #### Morgan Hokanson - Frontend Lead
 * Collaborate with the UX designer to guarantee that the frontend is fulfilling the designs
