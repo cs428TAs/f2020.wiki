@@ -25,6 +25,8 @@ Features expected (subject to change):
 
 These were some of my ideas as I was brainstorming what would need to be in an event planning application. This will most likely change!
 
+[Project Report](https://docs.google.com/spreadsheets/d/1fNhZnvJ-tRhtBtjOT4JHEBkGucoa7zcM7o_EmXD2Ixs/edit?usp=sharing)
+
 #### Sam Hopkins - Project Manager
 * Responsible for team logistics and hosting weekly meetings
 * Creates and refines features for product
