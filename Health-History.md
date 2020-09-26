@@ -10,7 +10,7 @@ Ultimately, **Health History** is meant to make doctor's visits easier and less 
 
 # Status Reports
 [All Reports](https://drive.google.com/drive/folders/1RyF07bMNqGKjjci9pL3iJitzF0rTDEAV?usp=sharing)
-1. [9/26 Status Report (WIP)](https://docs.google.com/spreadsheets/d/1CPLKII4Itcp5wrdRRC7njwu1vMlPl7-nhsAkunZ3G1c/edit?usp=sharing)
+1. [9/26 Status Report](https://docs.google.com/spreadsheets/d/1CPLKII4Itcp5wrdRRC7njwu1vMlPl7-nhsAkunZ3G1c/edit?usp=sharing)
 
 # Team Organization
    1. Tess Mika
