@@ -1,4 +1,5 @@
 [Team Organization Link](https://github.com/cs428TAs/f2020/wiki/3D-Printing-Team-Organization)
+
 [Status Reports](https://docs.google.com/spreadsheets/d/15n_0hlWg9OUSpZO-c3V5PQQD6URpjYiAfLYbLXvnXfc/edit#gid=940622142)
 
 Overview:
