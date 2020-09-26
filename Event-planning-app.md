@@ -46,11 +46,17 @@ These were some of my ideas as I was brainstorming what would need to be in an e
 * Contribute to developing the frontend 
 
 #### Jacson Tenney - Frontend Developer
+* Coordinate with Morgan to help make frontend changes
+* Learn the stack we are using and contribute to frontend development
 
 #### Justin Miller - Quality Assurance
+* Ensure all features are tested and uphold quality code
+* Help out with frontend development under Morgan
 
 #### DoHyeon Jeon - Backend Lead
-
+* Take lead on backend development
+* Understand the architecture by coordinating with Chief architect
+* Help design backend architecture
 
 [Team Role Structure](https://app.lucidchart.com/invitations/accept/74b56735-c283-4d48-b861-31b156dd51f5)
 
