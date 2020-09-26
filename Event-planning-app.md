@@ -59,5 +59,4 @@ These were some of my ideas as I was brainstorming what would need to be in an e
 * Help design backend architecture
 
 [Team Role Structure](https://app.lucidchart.com/documents/embeddedchart/4e0adc5f-4c17-4558-b494-4e59015c52b2)
-![Team Role Structure](https://app.lucidchart.com/documents/embeddedchart/4e0adc5f-4c17-4558-b494-4e59015c52b2)
 ***
