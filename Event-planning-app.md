@@ -58,6 +58,6 @@ These were some of my ideas as I was brainstorming what would need to be in an e
 * Understand the architecture by coordinating with Chief architect
 * Help design backend architecture
 
-[Team Role Structure](https://app.lucidchart.com/invitations/accept/74b56735-c283-4d48-b861-31b156dd51f5)
-![Team Role Structure] (https://app.lucidchart.com/documents/embeddedchart/4e0adc5f-4c17-4558-b494-4e59015c52b2)
+[Team Role Structure](https://app.lucidchart.com/documents/embeddedchart/4e0adc5f-4c17-4558-b494-4e59015c52b2)
+![Team Role Structure](https://app.lucidchart.com/documents/embeddedchart/4e0adc5f-4c17-4558-b494-4e59015c52b2)
 ***
