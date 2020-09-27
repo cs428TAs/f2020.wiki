@@ -9,7 +9,7 @@ Both providers and families can leave reviews for each other.  With the cost of 
 The source code for our project can be found at the [following github page](https://github.com/chesterd02/HealthCareApp).
 
 ## Status Reports
-1. https://docs.google.com/spreadsheets/d/17G83hArtjuJ4DWVD0FkDUzpfvMIIDCMN9IlBinKPfXs/edit?usp=sharing
+1. [Week 2020-09-19 - 2020-09-25](https://docs.google.com/spreadsheets/d/17G83hArtjuJ4DWVD0FkDUzpfvMIIDCMN9IlBinKPfXs/edit?usp=sharing)
 
 ## Roles and Responsibilities
 ### Chief Architect - Chester Davison
