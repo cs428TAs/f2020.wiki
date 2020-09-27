@@ -20,6 +20,6 @@ Information will be private to each group
 https://github.com/mcsederberg/fall2020
 
 ## Team Organization
-[https://docs.google.com/document/d/1xhAVVHQeBDb3e93pJ-qGnUeUryHUZ9_5xnIrLJB9yLE/edit?usp=sharing](Organization)
+(https://docs.google.com/document/d/1xhAVVHQeBDb3e93pJ-qGnUeUryHUZ9_5xnIrLJB9yLE/edit?usp=sharing)[Organization]
 ## Status Updates
-[https://discordapp.com/channels/729792711783088189/747523083845238809/759613288727445525](Updates)
+(https://discordapp.com/channels/729792711783088189/747523083845238809/759613288727445525)[Updates]
