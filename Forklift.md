@@ -22,4 +22,4 @@ https://github.com/mcsederberg/fall2020
 ## Team Organization
 [Organization](https://docs.google.com/document/d/1xhAVVHQeBDb3e93pJ-qGnUeUryHUZ9_5xnIrLJB9yLE/edit?usp=sharing)
 ## Status Updates
-[Updates](https://docs.google.com/spreadsheets/d/1EvfG1ZEe6KjehakTOiy9cj5XBSGdBacxi4x9AYZYE94/edit?usp=sharing)
+[9/26](https://docs.google.com/spreadsheets/d/1EvfG1ZEe6KjehakTOiy9cj5XBSGdBacxi4x9AYZYE94/edit?usp=sharing)
