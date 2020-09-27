@@ -5,13 +5,11 @@ Families can also post their needs such as hours per day, days per week, special
 
 Both providers and families can leave reviews for each other.  With the cost of assisted living facilities on the rise, this application will allow the elderly to remain in the comfort of their own homes while still receiving the care they need.
 
-## Individuals Working on this project
-1. Chester Davison
-2. Travis Bradshaw
-3. Ryan West
+## Source Code
+The source code for our project can be found at the [following github page](https://github.com/chesterd02/HealthCareApp).
 
-## Org Chart
-![](https://i.ibb.co/Ms7CVPT/Org-Chart.jpg)
+## Status Reports
+1. https://docs.google.com/spreadsheets/d/17G83hArtjuJ4DWVD0FkDUzpfvMIIDCMN9IlBinKPfXs/edit?usp=sharing
 
 ## Roles and Responsibilities
 ### Chief Architect - Chester Davison
@@ -29,3 +27,6 @@ Both providers and families can leave reviews for each other.  With the cost of 
 * Hosting weekly meetings and taking meeting notes
 * Ensure team is communicating to coordinate efforts
 * Assist in developing server
+
+## Org Chart
+![](https://i.ibb.co/Ms7CVPT/Org-Chart.jpg)
