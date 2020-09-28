@@ -34,7 +34,7 @@ Team:
 > * Provide JS support where possible
 > * Inspire lighthearted mirth where acceptable (and probably where unacceptable too) with bad jokes and puns
 > * Try to break the extension by testing it n stuff
-* Tayvin Woodall (Javascript Lead)
+* Tayvin Woodall (Master Chief of Javascript Lead)
 > * Design asynchronous architecture to fulfill specific feature requirements
 > * Establish data communication techniques between classes
 > * Design templates for JS methods 
