@@ -28,12 +28,11 @@ After the deadline for proposals are in, students will put their names on lists 
 2   | [[Carbon Footprint Reduction Game]]               | 4
 3   | [[Event planning app]]                            | 7
 4   | [[Health History]]                                | 4
-8   | [[Vehicle Maintenance Tracker]]                   | 6
-9   | [[Ncage Plus]]                   | 5
-10  | [[3D Printer Sharing App (Uber for 3D printing)]]         | 3
-11  | [Virtual Office Covid-19 Solution 👍](https://github.com/cs428TAs/f2020/wiki/Virtual-Office) | 1
-12  | [[Career Coaching Platform]]                      | 2 (Closed)
-13  | [Forklift](https://github.com/cs428TAs/f2020/wiki/Forklift) | 3 (Closed)
+5   | [[Vehicle Maintenance Tracker]]                   | 6
+6   | [[Ncage Plus]]                   | 5
+7   | [[3D Printer Sharing App (Uber for 3D printing)]]         | 3
+8   | [[Career Coaching Platform]]                      | 2 (Closed)
+9   | [Forklift](https://github.com/cs428TAs/f2020/wiki/Forklift) | 3 (Closed)
 Notes
 
 1 You may wish to copy the proposal example. You will need a list of interested individuals at the bottom of the page.
