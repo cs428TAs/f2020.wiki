@@ -14,10 +14,10 @@ The end product would be a Chrome extension that anyone could download and insta
 Team:
 * Riley Parish
 * Joseph Schafer (Chief Architect):
-> Define overall project specifications
-> Design application architecture by understanding relationship between all working parts
-> Standard code practices
-> Help with coding where needed (mostly structure and communication between pieces)
+> * Define overall project specifications
+> * Design application architecture by understanding relationship between all working parts
+> * Standard code practices
+> * Help with coding where needed (mostly structure and communication between pieces)
 * Nathan Nelson
 * Wyatt Houston
 * Tayvin Woodall
