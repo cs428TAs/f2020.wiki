@@ -22,10 +22,9 @@ After the deadline for proposals are in, students will put their names on lists 
 ### Links to Active Projects
 
 
-*#* | Project                                           | # of interested individuals 
+*#* | Project                                           | # of team members 
 ----|---------------------------------------------------|----------------------------
-1   | [[Grocery Hawk]]                                  | 0
-2   | [[Assisted Living Home Care App]]                 | 3
+1   | [[Assisted Living Home Care App]]                 | 3
 3   | [[Carbon Footprint Reduction Game]]               | 2
 4   | [[Event planning app]]                            | 9
 5   | [[Health History]]                                | 4
