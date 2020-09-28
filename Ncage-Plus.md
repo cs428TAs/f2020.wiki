@@ -20,5 +20,9 @@ Team:
 > * Help with coding where needed (mostly structure and communication between pieces)
 > * Writes test cases to ensure code is quality and does intended outcome
 * Nathan Nelson
-* Wyatt Houston
+* Wyatt Houston (Master of Integrations)
+> * Understand how chrome extensions operate.
+> * Ensure that the extension we create will work
+> * Provide JS support where possible
+> * Inspire lighthearted mirth where acceptable (and probably where unacceptable too) with bad jokes and puns
 * Tayvin Woodall
