@@ -25,7 +25,7 @@ After the deadline for proposals are in, students will put their names on lists 
 *#* | Project                                           | # of team members 
 ----|---------------------------------------------------|----------------------------
 1   | [[Assisted Living Home Care App]]                 | 3
-3   | [[Carbon Footprint Reduction Game]]               | 2
+3   | [[Carbon Footprint Reduction Game]]               | 4
 4   | [[Event planning app]]                            | 9
 5   | [[Health History]]                                | 4
 6   | [[Chef's Pal]]                                    | 6
