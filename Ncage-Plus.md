@@ -13,11 +13,12 @@ The end product would be a Chrome extension that anyone could download and insta
 
 Team:
 * Riley Parish
-* Joseph Schafer (Chief Architect):
+* Joseph Schafer (Chief Architect & QA Officer):
 > * Define overall project specifications
 > * Design application architecture by understanding relationship between all working parts
 > * Standard code practices
 > * Help with coding where needed (mostly structure and communication between pieces)
+> * Writes test cases to ensure code is quality and does intended outcome
 * Nathan Nelson
 * Wyatt Houston
 * Tayvin Woodall
