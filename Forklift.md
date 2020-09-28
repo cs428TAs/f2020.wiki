@@ -22,16 +22,16 @@ https://github.com/mcsederberg/fall2020
 ## Team Organization
 [Organization](https://docs.google.com/document/d/1xhAVVHQeBDb3e93pJ-qGnUeUryHUZ9_5xnIrLJB9yLE/edit?usp=sharing)
 ## Roles and Responsibilities
-Project Manager - Cara Johnson
+### Project Manager - Cara Johnson
 * Coordinate weekly meetings
 * Update status chart
 * Ensure individual team members are keeping up with their tasks
-Chief Architect - Michael Sederberg
+### Chief Architect - Michael Sederberg
 * Decide how pages fit together
 * Decide how data is passed between parts
 * Decide structure of application
 * Set up back-end
-Development Manger - Nicole Curtis
+### Development Manger - Nicole Curtis
 * Ensure project is coming together correctly
 * Vue-specialist - oversees Vue development
 
