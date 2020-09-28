@@ -13,6 +13,10 @@ The end product would be a Chrome extension that anyone could download and insta
 
 Team:
 * Riley Parish
+> * Manage communication between individuals on project
+> * Assign and review weekly tasks to individuals as needed to assure that the project stays on schedule
+> * Maintain the vision for the overall project
+> * Work with all other members to prioritize features and deliverables
 * Joseph Schafer (Chief Architect & QA Officer):
 > * Define overall project specifications
 > * Design application architecture by understanding relationship between all working parts
