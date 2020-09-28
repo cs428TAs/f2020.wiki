@@ -19,7 +19,11 @@ Team:
 > * Standard code practices
 > * Help with coding where needed (mostly structure and communication between pieces)
 > * Writes test cases to ensure code is quality and does intended outcome
-* Nathan Nelson
+* Nathan Nelson (Resident UI Expert)
+> * Understand the UI framework that Chrome Extensions are expected to use
+> * Design and implement the UI for the extension
+> * Be responsible for debugging UI issues
+> * Assist in design and implementation of the communication strategy between the UI and the rest of the extension
 * Wyatt Houston (Master of Integrations)
 > * Understand how chrome extensions operate.
 > * Ensure that the extension we create will work
