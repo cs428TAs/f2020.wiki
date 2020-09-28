@@ -12,7 +12,7 @@ If we have time, we could even add extra libraries of alternative images. Toilet
 The end product would be a Chrome extension that anyone could download and install to prank their friends.
 
 Team:
-* Riley Parish
+* Riley Parish (Project Manager)
 > * Manage communication between individuals on project
 > * Assign and review weekly tasks to individuals as needed to assure that the project stays on schedule
 > * Maintain the vision for the overall project
