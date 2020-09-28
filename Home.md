@@ -28,7 +28,6 @@ After the deadline for proposals are in, students will put their names on lists 
 2   | [[Carbon Footprint Reduction Game]]               | 4
 3   | [[Event planning app]]                            | 7
 4   | [[Health History]]                                | 4
-7   | [[Chore Chart]]                                   | 1
 8   | [[Vehicle Maintenance Tracker]]                   | 6
 9   | [[Ncage Plus]]                   | 5
 10  | [[3D Printer Sharing App (Uber for 3D printing)]]         | 3
