@@ -25,4 +25,5 @@ Team:
 > * Ensure that the extension we create will work
 > * Provide JS support where possible
 > * Inspire lighthearted mirth where acceptable (and probably where unacceptable too) with bad jokes and puns
+> * Try to break the extension by testing it n stuff
 * Tayvin Woodall
