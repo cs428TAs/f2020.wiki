@@ -49,4 +49,5 @@ Ultimately, **Health History** is meant to make doctor's visits easier and less 
 **Backend/DB Develop - _Zack Mortensen_**
 * Implement backend and DB to specifications of chief architect
 
-
+## Requirements
+https://docs.google.com/document/d/1oKduwT_4DH2IXIThLjUHdhP8qrf0WDFqcUTYDvudE_o/edit
