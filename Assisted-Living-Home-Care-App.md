@@ -14,6 +14,7 @@ The source code for our project can be found at the [following github page](http
 
 ## Status Reports
 1. [September 19 - September 25](https://docs.google.com/spreadsheets/d/17G83hArtjuJ4DWVD0FkDUzpfvMIIDCMN9IlBinKPfXs/edit?usp=sharing)
+2. [September 26 - October 2](https://docs.google.com/spreadsheets/d/1e7nEpZNULYDHDvTgNDXStWlXgXQWhbvP0H_T_nLyKww/edit?usp=sharing)
 
 ## Roles and Responsibilities
 ### Chief Architect - Chester Davison
