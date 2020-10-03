@@ -24,11 +24,13 @@ Features expected (subject to change):
 * View only and Edit roles for those invited to view
 
 These were some of my ideas as I was brainstorming what would need to be in an event planning application. This will most likely change!
+### Status Reports
+1. [Status Report 1](https://docs.google.com/spreadsheets/d/1fNhZnvJ-tRhtBtjOT4JHEBkGucoa7zcM7o_EmXD2Ixs/edit?usp=sharing)
+2.[Status Report 2](https://docs.google.com/spreadsheets/d/1fNhZnvJ-tRhtBtjOT4JHEBkGucoa7zcM7o_EmXD2Ixs/edit?usp=sharing)
 
 ### Deliverables
-1. [Status Reports](https://docs.google.com/spreadsheets/d/1fNhZnvJ-tRhtBtjOT4JHEBkGucoa7zcM7o_EmXD2Ixs/edit?usp=sharing)
-2. [Team Role Structure](https://app.lucidchart.com/documents/embeddedchart/4e0adc5f-4c17-4558-b494-4e59015c52b2)
-3. [Project Requirements](https://docs.google.com/document/d/1Wdx120CR3YR-YPJeJpGDj8t7Rx5Fxhb0J6Q-bF_bUA4/edit?usp=sharing)
+1. [Team Role Structure](https://app.lucidchart.com/documents/embeddedchart/4e0adc5f-4c17-4558-b494-4e59015c52b2)
+2. [Project Requirements](https://docs.google.com/document/d/1Wdx120CR3YR-YPJeJpGDj8t7Rx5Fxhb0J6Q-bF_bUA4/edit?usp=sharing)
 
 #### Sam Hopkins - Project Manager
 * Responsible for team logistics and hosting weekly meetings
