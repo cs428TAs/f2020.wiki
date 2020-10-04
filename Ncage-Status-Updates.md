@@ -2,5 +2,5 @@ Weekly Status Update 01
 ![](https://i.gyazo.com/188c2a15bce927817b579570bd590b0f.png)
 
 Weekly Status Report #2 [10/3/2020]
-![](https://imgur.com/a/VTtgssC)
+![](https://i.imgur.com/L1QGp1V.png)
 
