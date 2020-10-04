@@ -36,7 +36,7 @@ https://github.com/mcsederberg/fall2020
 * Vue-specialist - oversees Vue development
 
 ## Project Requirements
-[Requirements]()
+[Requirements](https://docs.google.com/spreadsheets/d/1BViZzjo63YZqtt2wXOhp4R8WCo10mbBYD4_VsCrbnRQ/edit?usp=sharing)
 
 ## Status Updates
 * [9/26](https://docs.google.com/spreadsheets/d/1EvfG1ZEe6KjehakTOiy9cj5XBSGdBacxi4x9AYZYE94/edit?usp=sharing) --> check Week 1 tab at bottom
