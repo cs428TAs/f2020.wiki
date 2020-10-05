@@ -38,6 +38,10 @@ https://github.com/mcsederberg/fall2020
 ## Project Requirements
 [Requirements](https://docs.google.com/spreadsheets/d/1BViZzjo63YZqtt2wXOhp4R8WCo10mbBYD4_VsCrbnRQ/edit?usp=sharing)
 
+## PERT Chart
+[Chart](https://lucid.app/invitations/accept/aee235ca-28cf-410f-9555-5d1be7bfc59f)
+![](file:///C:/Users/Cara/Downloads/PERT_chart.pdf)
+
 ## Status Updates
 * [9/26](https://docs.google.com/spreadsheets/d/1EvfG1ZEe6KjehakTOiy9cj5XBSGdBacxi4x9AYZYE94/edit?usp=sharing) --> check Week 1 tab at bottom
 * [10/3](https://docs.google.com/spreadsheets/d/1EvfG1ZEe6KjehakTOiy9cj5XBSGdBacxi4x9AYZYE94/edit?usp=sharing) --> check Week 2 tab at bottom
