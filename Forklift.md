@@ -40,7 +40,6 @@ https://github.com/mcsederberg/fall2020
 
 ## PERT Chart
 [Chart](https://lucid.app/invitations/accept/aee235ca-28cf-410f-9555-5d1be7bfc59f)
-![](file:///C:/Users/Cara/Downloads/PERT_chart.pdf)
 
 ## Status Updates
 * [9/26](https://docs.google.com/spreadsheets/d/1EvfG1ZEe6KjehakTOiy9cj5XBSGdBacxi4x9AYZYE94/edit?usp=sharing) --> check Week 1 tab at bottom
