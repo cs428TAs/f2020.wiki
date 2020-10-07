@@ -11,6 +11,8 @@ The source code for our project can be found at the [following github page](http
 ## Project Documents
 * [Org Chart](https://drive.google.com/file/d/17_54Z-ZY-mhvnaxjDrJ1B-GzUTuQYsQl/view?usp=sharing)
 * [Project Requirements](https://drive.google.com/file/d/1q9xtll5SiFOPzd5xecXUAixHhYbrzLt1/view?usp=sharing)
+* [PERT Chart](https://drive.google.com/file/d/1oSYMvdYv488V_Fr8AVWvpJX_gqguReAA/view?usp=sharing)
+* [Gantt Chart](https://drive.google.com/file/d/1mNzDso4DIlCR-XMuIXkZujRopjg-ke4S/view?usp=sharing)
 
 ## Status Reports
 1. [September 19 - September 25](https://docs.google.com/spreadsheets/d/17G83hArtjuJ4DWVD0FkDUzpfvMIIDCMN9IlBinKPfXs/edit?usp=sharing)
