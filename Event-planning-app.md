@@ -29,7 +29,7 @@ These were some of my ideas as I was brainstorming what would need to be in an e
 2. [Status Report 2](https://docs.google.com/spreadsheets/d/1fNhZnvJ-tRhtBtjOT4JHEBkGucoa7zcM7o_EmXD2Ixs/edit?usp=sharing)
 
 ### Deliverables
-1. [Team Role Structure](https://app.lucidchart.com/documents/embeddedchart/4e0adc5f-4c17-4558-b494-4e59015c52b2)
+1. [Team Role Structure](https://imgur.com/a/0x9Lvfq)
 2. [Project Requirements](https://docs.google.com/document/d/1Wdx120CR3YR-YPJeJpGDj8t7Rx5Fxhb0J6Q-bF_bUA4/edit?usp=sharing)
 
 #### Sam Hopkins - Project Manager
