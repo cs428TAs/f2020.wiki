@@ -33,6 +33,7 @@ These were some of my ideas as I was brainstorming what would need to be in an e
 1. [Team Role Structure](https://imgur.com/a/0x9Lvfq)
 2. [Project Requirements](https://docs.google.com/document/d/1Wdx120CR3YR-YPJeJpGDj8t7Rx5Fxhb0J6Q-bF_bUA4/edit?usp=sharing)
 3. [PERT Chart](https://imgur.com/a/rQFIHXl)
+4. [Gantt Chart](https://docs.google.com/spreadsheets/d/1y2_3gKe8hcdOImnW85kaWuKgWZlXtDuucwJ23HOaWoU/edit?usp=sharing)
 
 #### Sam Hopkins - Project Manager
 * Responsible for team logistics and hosting weekly meetings
