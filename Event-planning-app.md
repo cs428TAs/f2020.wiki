@@ -27,10 +27,12 @@ These were some of my ideas as I was brainstorming what would need to be in an e
 ### Status Reports
 1. [Status Report 1](https://docs.google.com/spreadsheets/d/1fNhZnvJ-tRhtBtjOT4JHEBkGucoa7zcM7o_EmXD2Ixs/edit?usp=sharing)
 2. [Status Report 2](https://docs.google.com/spreadsheets/d/1fNhZnvJ-tRhtBtjOT4JHEBkGucoa7zcM7o_EmXD2Ixs/edit?usp=sharing)
+3. [Status Report 3](https://docs.google.com/spreadsheets/d/1fNhZnvJ-tRhtBtjOT4JHEBkGucoa7zcM7o_EmXD2Ixs/edit?usp=sharing)
 
 ### Deliverables
 1. [Team Role Structure](https://imgur.com/a/0x9Lvfq)
 2. [Project Requirements](https://docs.google.com/document/d/1Wdx120CR3YR-YPJeJpGDj8t7Rx5Fxhb0J6Q-bF_bUA4/edit?usp=sharing)
+3. [PERT Chart](https://imgur.com/a/rQFIHXl)
 
 #### Sam Hopkins - Project Manager
 * Responsible for team logistics and hosting weekly meetings
