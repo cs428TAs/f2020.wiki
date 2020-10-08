@@ -4,7 +4,7 @@
 
 [Ncage Project Requirements](https://docs.google.com/document/d/1EcVapHSRrGDv0DFd_HL9rjTH_3BwHajFe92DoKnfjUs/edit?usp=sharing)
 
-[[Ncage PERT & GANT Chart]]
+[[Ncage PERT and GANT Chart]]
 
 ![](https://i.pinimg.com/originals/4a/43/2a/4a432a40da30f50b98aa5549e5ad55f6.jpg)
 
