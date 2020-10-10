@@ -25,6 +25,8 @@ Finalized Team:
 
 ## Deliverables
 3. [Project Requirements Document](https://docs.google.com/document/d/1lo0bPlRK1KJWZDpEGVZEhDArLz2Hi675SEImw3YKTlw/edit?usp=sharing)
+4. [Gantt Chart](https://students.cs.byu.edu/~jacwilli/GantChart.jpeg)
+5. [PERT Chart](https://students.cs.byu.edu/~jacwilli/PertChart.jpeg)
 
 ## Helpful Documents
 1. [Database Schema](https://docs.google.com/document/d/114hJ_BYUhOKLFtqQaiHM-Mga6Oyf4SNg6Q_VQx5wx6s/edit?usp=sharing)
