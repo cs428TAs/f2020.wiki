@@ -4,3 +4,8 @@ Weekly Status Update 01
 Weekly Status Report #2 [10/3/2020]
 ![](https://i.imgur.com/L1QGp1V.png)
 
+Weekly Status Report #2 [10/3/2020]
+![](https://i.imgur.com/oE16N7E.png)
+
+
+
