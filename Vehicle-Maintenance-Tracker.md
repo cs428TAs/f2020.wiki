@@ -28,10 +28,11 @@ Finalized Team:
 3. [Project Requirements Document](https://docs.google.com/document/d/1lo0bPlRK1KJWZDpEGVZEhDArLz2Hi675SEImw3YKTlw/edit?usp=sharing)
 4. [Gantt Chart](https://students.cs.byu.edu/~jacwilli/GantChart.jpeg)
 5. [PERT Chart](https://students.cs.byu.edu/~jacwilli/PertChart.jpeg)
-6. [Architecture Diagram](https://students.cs.byu.edu/~jacwilli/architecture.jpeg)
+6. [Architecture and Design Doc](https://docs.google.com/document/d/1kHxnSiCpM9xGrnb9HAkSoitciWw1oGrqc5-DkylBDGs/edit?usp=sharing)
 
 ## Helpful Documents
 1. [Database Schema](https://docs.google.com/document/d/114hJ_BYUhOKLFtqQaiHM-Mga6Oyf4SNg6Q_VQx5wx6s/edit?usp=sharing)
+1. [Architecture Diagram](https://students.cs.byu.edu/~jacwilli/architecture.jpeg)
 
 ## Org Chart
 ![](https://students.cs.byu.edu/~jacwilli/org_chart.jpeg)
