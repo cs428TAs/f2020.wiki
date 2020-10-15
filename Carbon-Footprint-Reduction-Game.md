@@ -12,6 +12,7 @@ Trying to gamify being environmentally friendly. You start with level 1 of vario
 - [Pert Chart](https://docs.google.com/drawings/d/1AE-W1va1STF3I_jw3qQ8diQx9TVL9fM9vkGVGFlkE4M/edit?usp=sharing)
 - [Gantt Chart](https://docs.google.com/spreadsheets/d/1j3v-VuEH4Gz8plTuoYOiCiQQGdYsDBmF7Fef-mABeNo/edit?usp=sharing)
 - [Design/Architecture Doc](https://docs.google.com/document/d/1eIBy8Jwk7qlZptX1EP9r0DiYQq9r33_uqibWzW5Jb08/edit?usp=sharing)
+- [UML](https://drive.google.com/file/d/1qH4gskFczRVrCO_n7-kKntwS-CYtmIYp/view?usp=sharing)
 
 ### Progress Reports
 - [Week 1](https://drive.google.com/file/d/12HI44EK2umLYcZ8roTw8HUrdyK4K92_c/view?usp=sharing)
