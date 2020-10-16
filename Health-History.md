@@ -13,19 +13,21 @@ Ultimately, **Health History** is meant to make doctor's visits easier and less 
 1. [9/26 Status Report](https://docs.google.com/spreadsheets/d/1CPLKII4Itcp5wrdRRC7njwu1vMlPl7-nhsAkunZ3G1c/edit?usp=sharing)
 2. [10/3 Status Report](https://docs.google.com/spreadsheets/d/1ldJ1s_NOpzJNGx26mcTs341RgZb_5G8TalAaylUEbZQ/edit?usp=sharing)
 3. [10/10 Status Report](https://docs.google.com/spreadsheets/d/1b0SpWVN-Me3h89qvQEYG0p0HB8-dosXQnxEN-gzQ47o/edit?usp=sharing)
+4. [10/17 Status Report](https://docs.google.com/spreadsheets/d/1PQ89X1Rp8ChtmLOrGkELiQKIrU1xFRUSFNT9S_Pr7C4/edit#gid=2133926929)
 
-# Team Organization
-   1. Tess Mika
-   2. John Paul Andersen
-   3. Zack Mortensen
-   4. Jacob Davis
+# Deliverables
 
-## Organization Chart
+### [Requirements Document](https://docs.google.com/document/d/1oKduwT_4DH2IXIThLjUHdhP8qrf0WDFqcUTYDvudE_o/edit)
+### [PERT Chart](https://docs.google.com/drawings/d/1OQxfEWSzo7sP2k7_TH8JOIxxmkoqwWcZtWzG5R3ovlI/edit?usp=sharing)
+### [Gantt Chart](https://docs.google.com/spreadsheets/d/1M61BKiofcaP8gnPeACpBIp0Dfn8YjZc7WOgj1Iasweo/edit?usp=sharing)
+### *[*Architecture/Design Document](https://drive.google.com/file/d/1G2ybgYoOQu7yw3Ad5V38skjzEIjbqWuX/view)*
+
+### Organization Chart
 <p align="center">
   <img src="https://i.imgur.com/sEftT6s.png" alt="Org Chart" width="75%">
 </p>
 
-## Roles
+### Roles
 **Project Manager - _Jacob Davis_**
 * Organize team communication (slack, meetings, github, etc.)
 * Assign weekly tasks and ensure projects deadlines are met
@@ -50,9 +52,3 @@ Ultimately, **Health History** is meant to make doctor's visits easier and less 
 
 **Backend/DB Develop - _Zack Mortensen_**
 * Implement backend and DB to specifications of chief architect
-
-## Other Docs/Charts
-
-### [Requirements Document](https://docs.google.com/document/d/1oKduwT_4DH2IXIThLjUHdhP8qrf0WDFqcUTYDvudE_o/edit)
-### [PERT Chart](https://docs.google.com/drawings/d/1OQxfEWSzo7sP2k7_TH8JOIxxmkoqwWcZtWzG5R3ovlI/edit?usp=sharing)
-### [Gantt Chart](https://docs.google.com/spreadsheets/d/1M61BKiofcaP8gnPeACpBIp0Dfn8YjZc7WOgj1Iasweo/edit?usp=sharing)
