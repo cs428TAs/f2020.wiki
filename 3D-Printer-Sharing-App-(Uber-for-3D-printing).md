@@ -6,6 +6,8 @@
 
 [Gantt](https://github.com/dillonkh/test/blob/master/unite3d-gantt.pdf)
 
+[Arch & Design](https://docs.google.com/document/d/1t1zDQ3b46RYD63HQTSyiD40sywywVp3AaUE2nW5Bv4s/edit?usp=sharing)
+
 Overview:
 3D printing has many applications and is a growing industry, one of the issues, however, is that not many people have access to a 3D printer.
 This is basically how it would work:
