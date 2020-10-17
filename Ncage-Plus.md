@@ -8,9 +8,9 @@
 
 [[Ncage PERT and GANT Chart]]
 
-![](https://i.pinimg.com/originals/4a/43/2a/4a432a40da30f50b98aa5549e5ad55f6.jpg)
-
 [Design Document](https://docs.google.com/document/d/1S3fMpx7kqanWJAltKEd2Yte_TpXc0XyNA9VDRdtILN8/edit?usp=sharing)
+
+![](https://i.pinimg.com/originals/4a/43/2a/4a432a40da30f50b98aa5549e5ad55f6.jpg)
 
 There's an existing Chrome extension called "Ncage." The idea is that you enable it on a friend's browser and for as long as it's enabled, it will replace all images on news feeds, social media, shopping sites, etc., with pictures and GIFs of Nicholas Cage. It's hilarious (go try it out if you haven't seen it before).
 
