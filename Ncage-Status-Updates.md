@@ -8,7 +8,7 @@ Weekly Status Report #3 [10/10/2020]
 ![](https://i.imgur.com/oE16N7E.png)
 
 Weekly Status Report #3 [10/17/2020]
-![](https://imgur.com/NwQKJp5)
+![](https://i.imgur.com/NwQKJp5.png)
 
 
 
