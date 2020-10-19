@@ -31,8 +31,9 @@ Finalized Team:
 6. [Architecture and Design Doc](https://docs.google.com/document/d/1kHxnSiCpM9xGrnb9HAkSoitciWw1oGrqc5-DkylBDGs/edit?usp=sharing)
 
 ## Helpful Documents
-1. [Database Schema](https://docs.google.com/document/d/114hJ_BYUhOKLFtqQaiHM-Mga6Oyf4SNg6Q_VQx5wx6s/edit?usp=sharing)
-1. [Architecture Diagram](https://students.cs.byu.edu/~jacwilli/architecture.jpeg)
+- [Database Schema](https://docs.google.com/document/d/114hJ_BYUhOKLFtqQaiHM-Mga6Oyf4SNg6Q_VQx5wx6s/edit?usp=sharing)
+- [Architecture Diagram](https://students.cs.byu.edu/~jacwilli/architecture.jpeg)
+- [API Doc](https://docs.google.com/document/d/1B0u_YIR6LZfrrXCfE9QJ1uY2BRcYKm6270Oajn3Nk04)
 
 ## Org Chart
 ![](https://students.cs.byu.edu/~jacwilli/org_chart.jpeg)
