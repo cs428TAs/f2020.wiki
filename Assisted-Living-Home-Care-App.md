@@ -14,12 +14,14 @@ The source code for our project can be found at the [following github page](http
 * [PERT Chart](https://drive.google.com/file/d/1oSYMvdYv488V_Fr8AVWvpJX_gqguReAA/view?usp=sharing)
 * [Gantt Chart](https://drive.google.com/file/d/1mNzDso4DIlCR-XMuIXkZujRopjg-ke4S/view?usp=sharing)
 * [Architecture and Design Document](https://drive.google.com/file/d/1vGD3B6nQhBRtxJZB3Q1jvT9OYrbkK3AQ/view?usp=sharing)
+* [SQA and Test Document](https://drive.google.com/file/d/11wE27T8WA4g8hgLLwn8au48vkYRf3nyP/view?usp=sharing)
 
 ## Status Reports
 1. [September 19 - September 25](https://docs.google.com/spreadsheets/d/17G83hArtjuJ4DWVD0FkDUzpfvMIIDCMN9IlBinKPfXs/edit?usp=sharing)
 2. [September 26 - October 2](https://docs.google.com/spreadsheets/d/1e7nEpZNULYDHDvTgNDXStWlXgXQWhbvP0H_T_nLyKww/edit?usp=sharing)
 3. [October 3 - October 9](https://docs.google.com/spreadsheets/d/17M7fUCb3RK29YEWAmzhA6qWZZKFEtlrB9ueEw9bmHy8/edit?usp=sharing)
 4. [October 10 - October 16](https://docs.google.com/spreadsheets/d/1QoluZDqvuNdWGnn3Fu5tcFyC93dSjI00lgDqLeRBN9I/edit?usp=sharing)
+5. [Octover 17 - October 23](https://docs.google.com/spreadsheets/d/1sWUHvnLVwglrd3awsubIjM8Cb6wRv_h4UjI1jbbfKlo/edit?usp=sharing)
 
 ## Roles and Responsibilities
 ### Chief Architect - Chester Davison
