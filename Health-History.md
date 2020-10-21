@@ -20,8 +20,8 @@ Ultimately, **Health History** is meant to make doctor's visits easier and less 
 ### [Requirements Document](https://docs.google.com/document/d/1oKduwT_4DH2IXIThLjUHdhP8qrf0WDFqcUTYDvudE_o/edit)
 ### [PERT Chart](https://docs.google.com/drawings/d/1OQxfEWSzo7sP2k7_TH8JOIxxmkoqwWcZtWzG5R3ovlI/edit?usp=sharing)
 ### [Gantt Chart](https://docs.google.com/spreadsheets/d/1M61BKiofcaP8gnPeACpBIp0Dfn8YjZc7WOgj1Iasweo/edit?usp=sharing)
-### *[*Architecture/Design Document](https://drive.google.com/file/d/1G2ybgYoOQu7yw3Ad5V38skjzEIjbqWuX/view)*
-### [Software QA Plan Document](https://docs.google.com/document/d/1kcOkVNdV7LC-jCS9rEoHIijjFoFoniXs_sWzlsmkXP8/view)
+### [Architecture/Design Document](https://drive.google.com/file/d/1G2ybgYoOQu7yw3Ad5V38skjzEIjbqWuX/view)
+### *[*Software QA Plan Document](https://docs.google.com/document/d/1kcOkVNdV7LC-jCS9rEoHIijjFoFoniXs_sWzlsmkXP8/view)*
 
 ### Organization Chart
 <p align="center">
