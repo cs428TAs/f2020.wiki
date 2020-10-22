@@ -14,9 +14,11 @@ Trying to gamify being environmentally friendly. You start with level 1 of vario
 - [Design/Architecture Doc](https://docs.google.com/document/d/1eIBy8Jwk7qlZptX1EP9r0DiYQq9r33_uqibWzW5Jb08/edit?usp=sharing)
 - [Backend UML Architecture](https://drive.google.com/file/d/1jKUwRE5KY8CLQh6WZibSgoRMCKckdP-O/view?usp=sharing)
 - [Frontend UML Architecture](https://drive.google.com/file/d/1j5KI6jYxcRr9EnJKVt6yGcbmh8Xwd5Q7/view?usp=sharing)
+- [Test Plan](https://docs.google.com/document/d/1WYpFiRGUuM_VXFIuaUy54M62VQUNdHa6moOZAnUfjW4/edit?usp=sharing)
 
 ### Progress Reports
 - [Week 1](https://drive.google.com/file/d/12HI44EK2umLYcZ8roTw8HUrdyK4K92_c/view?usp=sharing)
 - [Week 2](https://docs.google.com/spreadsheets/d/1Po1lE8bAe7mu1IFD9LVT-vDrHjX0nc3y/edit#gid=2137014257)
 - [Week 3](https://docs.google.com/spreadsheets/d/1jERcbTFmqUKviAeJAny5E8MUyaBUPsbXSTMDesA9BgE/edit#gid=2137014257)
 - [Week 4](https://docs.google.com/spreadsheets/d/112Cjsjx2yQhUSLnUbSAPMD7WlHBdKLzRhKPfkYmMrb8/edit#gid=2137014257)
+- [Week 5](https://docs.google.com/spreadsheets/d/1ZkT9320oZu6GV4UhXqbpWv3rBBCc97d_wh-ftMgxCPs/edit?usp=sharing)
