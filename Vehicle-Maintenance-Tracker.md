@@ -30,6 +30,7 @@ Finalized Team:
 4. [Gantt Chart](https://students.cs.byu.edu/~jacwilli/GantChart.jpeg)
 5. [PERT Chart](https://students.cs.byu.edu/~jacwilli/PertChart.jpeg)
 6. [Architecture and Design Doc](https://docs.google.com/document/d/1kHxnSiCpM9xGrnb9HAkSoitciWw1oGrqc5-DkylBDGs/edit?usp=sharing)
+7. [Testing Strategy and Methods](https://docs.google.com/document/d/19qCes_YV6dDzqPUQeGuqzBeysbdhZjMBhFu06lgozdY/edit?usp=sharing)
 
 ## Helpful Documents
 - [Database Schema](https://docs.google.com/document/d/114hJ_BYUhOKLFtqQaiHM-Mga6Oyf4SNg6Q_VQx5wx6s/edit?usp=sharing)
