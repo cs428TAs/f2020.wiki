@@ -35,6 +35,14 @@ https://github.com/mcsederberg/fall2020
 * Ensure project is coming together correctly
 * Vue-specialist - oversees Vue development
 
+## Deliverables
+*#* | Deliverable                                          
+----|---------------------------------------------------
+1   | [Project Requirements](https://docs.google.com/spreadsheets/d/1BViZzjo63YZqtt2wXOhp4R8WCo10mbBYD4_VsCrbnRQ/edit?usp=sharing)
+2   | [PERT and Gantt Charts](https://docs.google.com/document/d/1zfWjsdUb7vto4n81ZqytOFZ4dRcF0yvEt-6ubeyKA-g/edit?usp=drivesdk)               
+3   | [[Event planning app]]                            
+4   | [[Health History]]                                
+
 ## Project Requirements
 [Requirements](https://docs.google.com/spreadsheets/d/1BViZzjo63YZqtt2wXOhp4R8WCo10mbBYD4_VsCrbnRQ/edit?usp=sharing)
 
