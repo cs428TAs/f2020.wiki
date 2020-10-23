@@ -35,25 +35,12 @@ https://github.com/mcsederberg/fall2020
 * Ensure project is coming together correctly
 * Vue-specialist - oversees Vue development
 
-## Deliverables
 *#* | Deliverable                                          
 ----|---------------------------------------------------
 1   | [Project Requirements](https://docs.google.com/spreadsheets/d/1BViZzjo63YZqtt2wXOhp4R8WCo10mbBYD4_VsCrbnRQ/edit?usp=sharing)
 2   | [PERT and Gantt Charts](https://docs.google.com/document/d/1zfWjsdUb7vto4n81ZqytOFZ4dRcF0yvEt-6ubeyKA-g/edit?usp=drivesdk)               
-3   | [[Event planning app]]                            
-4   | [[Health History]]                                
-
-## Project Requirements
-[Requirements](https://docs.google.com/spreadsheets/d/1BViZzjo63YZqtt2wXOhp4R8WCo10mbBYD4_VsCrbnRQ/edit?usp=sharing)
-
-## PERT and Gantt Charts
-[Charts](https://docs.google.com/document/d/1zfWjsdUb7vto4n81ZqytOFZ4dRcF0yvEt-6ubeyKA-g/edit?usp=drivesdk)
-
-## Architecture and Design
-[Architecture](https://docs.google.com/document/d/1ir07VZvuZYCVz8S3pgVDYWI9v0Gu2zj1Y98hYxot_CU/edit?usp=sharing) 
-
-## Testing
-[Testing](https://docs.google.com/document/d/1UW5B8G9FQyT19lYsyfAdBjbAZyPHBtGFqnme72JV8jw/edit?usp=sharing)
+3   | [Architecture and Design](https://docs.google.com/document/d/1ir07VZvuZYCVz8S3pgVDYWI9v0Gu2zj1Y98hYxot_CU/edit?usp=sharing)                         
+4   | [Testing](https://docs.google.com/document/d/1UW5B8G9FQyT19lYsyfAdBjbAZyPHBtGFqnme72JV8jw/edit?usp=sharing)                              
 
 ## Status Updates
 * [9/26](https://docs.google.com/spreadsheets/d/1EvfG1ZEe6KjehakTOiy9cj5XBSGdBacxi4x9AYZYE94/edit?usp=sharing)  --> check Week 1 tab at bottom
