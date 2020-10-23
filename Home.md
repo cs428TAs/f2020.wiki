@@ -18,7 +18,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 5   | [[Vehicle Maintenance Tracker]]                   | 6
 6   | [[Ncage Plus]]                   | 5
 7   | [[3D Printer Sharing App (Uber for 3D printing)]]         | 3
-8   | [[Career Coaching Platform]]                      | 2 (Closed)
+8   | [[Misc. Project]]                      | 2 (Closed)
 9   | [Forklift](https://github.com/cs428TAs/f2020/wiki/Forklift) | 3 (Closed)
 
 ## Proposed Projects
