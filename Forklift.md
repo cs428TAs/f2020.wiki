@@ -44,8 +44,12 @@ https://github.com/mcsederberg/fall2020
 ## Architecture and Design
 [Architecture](https://docs.google.com/document/d/1ir07VZvuZYCVz8S3pgVDYWI9v0Gu2zj1Y98hYxot_CU/edit?usp=sharing) 
 
+## Testing
+[Testing](https://docs.google.com/document/d/1UW5B8G9FQyT19lYsyfAdBjbAZyPHBtGFqnme72JV8jw/edit?usp=sharing)
+
 ## Status Updates
 * [9/26](https://docs.google.com/spreadsheets/d/1EvfG1ZEe6KjehakTOiy9cj5XBSGdBacxi4x9AYZYE94/edit?usp=sharing)  --> check Week 1 tab at bottom
 * [10/3](https://docs.google.com/spreadsheets/d/1EvfG1ZEe6KjehakTOiy9cj5XBSGdBacxi4x9AYZYE94/edit?usp=sharing)  --> check Week 2 tab at bottom
 * [10/10](https://docs.google.com/spreadsheets/d/1EvfG1ZEe6KjehakTOiy9cj5XBSGdBacxi4x9AYZYE94/edit?usp=sharing) --> check Week 3 tab at bottom
 * [10/17](https://docs.google.com/spreadsheets/d/1EvfG1ZEe6KjehakTOiy9cj5XBSGdBacxi4x9AYZYE94/edit?usp=sharing) --> check Week 4 tab at bottom
+* [10/24](https://docs.google.com/spreadsheets/d/1EvfG1ZEe6KjehakTOiy9cj5XBSGdBacxi4x9AYZYE94/edit?usp=sharing) --> check Week 5 tab at bottom
