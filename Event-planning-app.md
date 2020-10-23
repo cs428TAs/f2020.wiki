@@ -36,6 +36,7 @@ These were some of my ideas as I was brainstorming what would need to be in an e
 3. [PERT Chart](https://imgur.com/a/rQFIHXl)
 4. [Gantt Chart](https://docs.google.com/spreadsheets/d/1y2_3gKe8hcdOImnW85kaWuKgWZlXtDuucwJ23HOaWoU/edit?usp=sharing)
 5. [Architecture & Design Sheet](https://docs.google.com/document/d/1TeG8mAooOuNir0k_x6YTOV4e1qW5-u03oRnM23r-MAQ/edit?usp=sharing)
+6. [Test Plan](https://docs.google.com/document/d/1NZzWDvkwzDSYr9piRjn_K3Ch6A21qPFjrYT7H4fomTo/edit)
 
 #### Sam Hopkins - Project Manager
 * Responsible for team logistics and hosting weekly meetings
