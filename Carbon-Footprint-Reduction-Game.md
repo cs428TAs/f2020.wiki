@@ -15,6 +15,7 @@ Trying to gamify being environmentally friendly. You start with level 1 of vario
 - [Backend UML Architecture](https://drive.google.com/file/d/1jKUwRE5KY8CLQh6WZibSgoRMCKckdP-O/view?usp=sharing)
 - [Frontend UML Architecture](https://drive.google.com/file/d/1j5KI6jYxcRr9EnJKVt6yGcbmh8Xwd5Q7/view?usp=sharing)
 - [Test Plan](https://docs.google.com/document/d/1WYpFiRGUuM_VXFIuaUy54M62VQUNdHa6moOZAnUfjW4/edit?usp=sharing)
+- [Test List](https://docs.google.com/spreadsheets/d/1f2H78koYnwlFzpABFYssqKCKG1I8hN0w-PufPA7v-_U/edit?usp=sharing)
 
 ### Progress Reports
 - [Week 1](https://drive.google.com/file/d/12HI44EK2umLYcZ8roTw8HUrdyK4K92_c/view?usp=sharing)
