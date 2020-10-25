@@ -8,6 +8,8 @@
 
 [Arch & Design](https://docs.google.com/document/d/1t1zDQ3b46RYD63HQTSyiD40sywywVp3AaUE2nW5Bv4s/edit?usp=sharing)
 
+[Test Plan](https://docs.google.com/document/d/1-fBW0pM8SK-RL7xhcxljktGQCi6mh_b3ESLQbbqcEf4/edit)
+
 Overview:
 3D printing has many applications and is a growing industry, one of the issues, however, is that not many people have access to a 3D printer.
 This is basically how it would work:
