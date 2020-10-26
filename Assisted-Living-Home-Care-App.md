@@ -6,7 +6,7 @@ Families can also post their needs such as hours per day, days per week, special
 Both providers and families can leave reviews for each other.  With the cost of assisted living facilities on the rise, this application will allow the elderly to remain in the comfort of their own homes while still receiving the care they need.
 
 ## Source Code
-The source code for our project can be found at the [following github page](https://github.com/chesterd02/HealthCareApp).
+The source code for our project can be found at the [following github page](https://github.com/chesterd02/homehealthcare-website).
 
 ## Project Documents
 * [Org Chart](https://drive.google.com/file/d/17_54Z-ZY-mhvnaxjDrJ1B-GzUTuQYsQl/view?usp=sharing)
