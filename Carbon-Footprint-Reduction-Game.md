@@ -23,3 +23,4 @@ Trying to gamify being environmentally friendly. You start with level 1 of vario
 - [Week 3](https://docs.google.com/spreadsheets/d/1jERcbTFmqUKviAeJAny5E8MUyaBUPsbXSTMDesA9BgE/edit#gid=2137014257)
 - [Week 4](https://docs.google.com/spreadsheets/d/112Cjsjx2yQhUSLnUbSAPMD7WlHBdKLzRhKPfkYmMrb8/edit#gid=2137014257)
 - [Week 5](https://docs.google.com/spreadsheets/d/1ZkT9320oZu6GV4UhXqbpWv3rBBCc97d_wh-ftMgxCPs/edit?usp=sharing)
+- [Week 6](https://docs.google.com/spreadsheets/d/1pFXGgOZGuL7r08t-YAyL9TSQEctQQgY2gAqyCeGmXLE/edit?usp=sharing)
