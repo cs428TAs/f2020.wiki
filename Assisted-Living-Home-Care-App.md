@@ -21,7 +21,8 @@ The source code for our project can be found at the [following github page](http
 2. [September 26 - October 2](https://docs.google.com/spreadsheets/d/1e7nEpZNULYDHDvTgNDXStWlXgXQWhbvP0H_T_nLyKww/edit?usp=sharing)
 3. [October 3 - October 9](https://docs.google.com/spreadsheets/d/17M7fUCb3RK29YEWAmzhA6qWZZKFEtlrB9ueEw9bmHy8/edit?usp=sharing)
 4. [October 10 - October 16](https://docs.google.com/spreadsheets/d/1QoluZDqvuNdWGnn3Fu5tcFyC93dSjI00lgDqLeRBN9I/edit?usp=sharing)
-5. [Octover 17 - October 23](https://docs.google.com/spreadsheets/d/1sWUHvnLVwglrd3awsubIjM8Cb6wRv_h4UjI1jbbfKlo/edit?usp=sharing)
+5. [October 17 - October 23](https://docs.google.com/spreadsheets/d/1sWUHvnLVwglrd3awsubIjM8Cb6wRv_h4UjI1jbbfKlo/edit?usp=sharing)
+6. [October 24 - October 30](https://docs.google.com/spreadsheets/d/1Yva0FSABv2HJ_FRSoFR8ZJhi4KNalYiD0PzJnxA6TCA/edit?usp=sharing)
 
 ## Roles and Responsibilities
 ### Chief Architect - Chester Davison
