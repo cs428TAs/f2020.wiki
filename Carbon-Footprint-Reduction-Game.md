@@ -16,6 +16,7 @@ Trying to gamify being environmentally friendly. You start with level 1 of vario
 - [Frontend UML Architecture](https://drive.google.com/file/d/1j5KI6jYxcRr9EnJKVt6yGcbmh8Xwd5Q7/view?usp=sharing)
 - [Test Plan](https://docs.google.com/document/d/1WYpFiRGUuM_VXFIuaUy54M62VQUNdHa6moOZAnUfjW4/edit?usp=sharing)
 - [Test List](https://docs.google.com/spreadsheets/d/1f2H78koYnwlFzpABFYssqKCKG1I8hN0w-PufPA7v-_U/edit?usp=sharing)
+- [Code Review Report](https://docs.google.com/document/d/1o8dDCwQZ-IP_B38V8_gme5o85jPXMc1y_ji4_umBT8c/edit?usp=sharing)
 
 ### Progress Reports
 - [Week 1](https://drive.google.com/file/d/12HI44EK2umLYcZ8roTw8HUrdyK4K92_c/view?usp=sharing)
@@ -24,3 +25,4 @@ Trying to gamify being environmentally friendly. You start with level 1 of vario
 - [Week 4](https://docs.google.com/spreadsheets/d/112Cjsjx2yQhUSLnUbSAPMD7WlHBdKLzRhKPfkYmMrb8/edit#gid=2137014257)
 - [Week 5](https://docs.google.com/spreadsheets/d/1ZkT9320oZu6GV4UhXqbpWv3rBBCc97d_wh-ftMgxCPs/edit?usp=sharing)
 - [Week 6](https://docs.google.com/spreadsheets/d/1pFXGgOZGuL7r08t-YAyL9TSQEctQQgY2gAqyCeGmXLE/edit?usp=sharing)
+- [Week 7](https://docs.google.com/spreadsheets/d/1VgelvlYdILVFiDKBUy5GcZJp_o774_XPs-vDoyh_F2s/edit#gid=2137014257)
