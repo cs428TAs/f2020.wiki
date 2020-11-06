@@ -15,6 +15,7 @@ The source code for our project can be found at the [following github page](http
 * [Gantt Chart](https://drive.google.com/file/d/1mNzDso4DIlCR-XMuIXkZujRopjg-ke4S/view?usp=sharing)
 * [Architecture and Design Document](https://drive.google.com/file/d/1vGD3B6nQhBRtxJZB3Q1jvT9OYrbkK3AQ/view?usp=sharing)
 * [SQA and Test Document](https://drive.google.com/file/d/11wE27T8WA4g8hgLLwn8au48vkYRf3nyP/view?usp=sharing)
+* [Code Review Submissions](https://docs.google.com/document/d/1C8CB-O008YvC1-98nMl8WL_V5A1OmoH0qUEHB0ja8MI/edit?usp=sharing)
 
 ## Status Reports
 1. [September 19 - September 25](https://docs.google.com/spreadsheets/d/17G83hArtjuJ4DWVD0FkDUzpfvMIIDCMN9IlBinKPfXs/edit?usp=sharing)
