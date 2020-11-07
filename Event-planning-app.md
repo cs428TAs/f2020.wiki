@@ -40,7 +40,7 @@ These were some of my ideas as I was brainstorming what would need to be in an e
 4. [Gantt Chart](https://docs.google.com/spreadsheets/d/1y2_3gKe8hcdOImnW85kaWuKgWZlXtDuucwJ23HOaWoU/edit?usp=sharing)
 5. [Architecture & Design Sheet](https://docs.google.com/document/d/1TeG8mAooOuNir0k_x6YTOV4e1qW5-u03oRnM23r-MAQ/edit?usp=sharing)
 6. [Test Plan](https://docs.google.com/document/d/1NZzWDvkwzDSYr9piRjn_K3Ch6A21qPFjrYT7H4fomTo/edit)
-7 **Code Review Statement**: Every Member on our team participated in code reviews, and it is currently a part of our pull request process as well. It has helped the team members better understand the overall structure of the code, as well as how new features would fit with existing parts of the software.
+7. **Code Review Statement**: Every Member on our team participated in code reviews, and it is currently a part of our pull request process as well. It has helped the team members better understand the overall structure of the code, as well as how new features would fit with existing parts of the software.
 
 #### Sam Hopkins - Project Manager
 * Responsible for team logistics and hosting weekly meetings
