@@ -26,6 +26,11 @@ Ultimately, **Health History** is meant to make doctor's visits easier and less 
 ### [Architecture/Design Document](https://drive.google.com/file/d/1G2ybgYoOQu7yw3Ad5V38skjzEIjbqWuX/view)
 ### [Software QA Plan Document](https://docs.google.com/document/d/1kcOkVNdV7LC-jCS9rEoHIijjFoFoniXs_sWzlsmkXP8/view)
 
+### Code Reviews
+Each member of our team completed a code review through Github's pull request feature. 
+
+From our code reviews, the general experience was that there is a high level of unfamiliarity with code we didn't write ourselves (in our project the languages/frameworks are different). While we can't expect to completely understand the code, reviews are beneficial to raise awareness of other aspects of the project and how our code should interact with them. Code reviews also allows us to provide feedback on design/architecture and catch inconsistencies. 
+
 ### Organization Chart
 <p align="center">
   <img src="https://i.imgur.com/sEftT6s.png" alt="Org Chart" width="75%">
