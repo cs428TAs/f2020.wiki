@@ -34,6 +34,7 @@ Finalized Team:
 5. [PERT Chart](https://students.cs.byu.edu/~jacwilli/PertChart.jpeg)
 6. [Architecture and Design Doc](https://docs.google.com/document/d/1kHxnSiCpM9xGrnb9HAkSoitciWw1oGrqc5-DkylBDGs/edit?usp=sharing)
 7. [Testing Strategy and Methods](https://docs.google.com/document/d/19qCes_YV6dDzqPUQeGuqzBeysbdhZjMBhFu06lgozdY/edit?usp=sharing)
+8. [Code Reviews](https://docs.google.com/document/d/11IL-S7LFe9vj0UWWIKGiuRRRz65psHGIamLWWQ0w3b0/edit?usp=sharing)
 
 ## Helpful Documents
 - [Database Schema](https://docs.google.com/document/d/114hJ_BYUhOKLFtqQaiHM-Mga6Oyf4SNg6Q_VQx5wx6s/edit?usp=sharing)
