@@ -23,7 +23,7 @@ The end product would be a Chrome extension that anyone could download and insta
 
 Code reviews:
 * Riley Parish
-> I performed a code review. I think these are valuable for a number of reasons. It's easy to miss small things sometimes, and a code review from another team member can catch mistakes that might have otherwise caused a problem. Code reviews and suggestions can also help improve code readability; because it's easy to write code that you fully understand but may not be as clear for someone else. Another reason is that there are numerous ways to solve any given problem and it can be really beneficial to just to have another set of eyes looking at the problem. The more people think about the problem, the better the final solution will be (generally).
+> I performed a code review. I think code reviews are valuable for a number of reasons. It's easy to miss small things sometimes, and a code review from another team member can catch mistakes that might have otherwise caused a problem. Code reviews and suggestions can also help improve code readability because it's easy to write code that you fully understand but may not be as clear for someone else. Another reason is that there are numerous ways to solve any given problem and it can be really beneficial to just to have another set of eyes looking at the problem. The more people think about the problem, the better the final solution will be (generally).
 
 * Joseph Schafer
 
