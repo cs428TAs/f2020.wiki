@@ -32,6 +32,7 @@ Code reviews:
 > I performed a code review. I think that the main thing I learned from this process was that it's important to get everyone's feedback (or at least give everyone a chance to look at the code) before accepting the changes; there was an issue that one person brought up after two people had already OK'd the code and it had been formally accepted. It was easy to revert the changes and fix the issue, but this just highlighted for me the importance of not being hasty to accept changes.
 
 * Wyatt Houston
+> I performed some code reviews for my teammate's code. It was very enlightening to see everything unfold. I OK'd a change too early since the logic was sound and being quite late at night I didn't remember to see how well it integrated with everything else and as such there were some minor problems. See Nathan's comment above. Being a computer engineering student, doing code reviews is not usually part of my day to day homework so it was cool to learn rather hands-on how they are done and what can go wrong if you don't do them/do them wrong
 
 * Tayvin Woodall
 
