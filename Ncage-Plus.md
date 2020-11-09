@@ -27,11 +27,11 @@ Code reviews:
 
 * Joseph Schafer
 
-*Nathan Nelson
+* Nathan Nelson
 
-*Wyatt Houston
+* Wyatt Houston
 
-*Tayvin Woodall
+* Tayvin Woodall
 
 
 
