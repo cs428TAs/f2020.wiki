@@ -29,6 +29,7 @@ Code reviews:
 > I reviewed Tayvin Woodall's code. It was helpful to review his code because I was able to see his different approach to solving the image sizing issue and then input from Riley Parish about a different solution that may be more robust. A code review may also help in making the code simpler and easier to read.
 
 * Nathan Nelson
+> I performed a code review. I think that the main thing I learned from this process was that it's important to get everyone's feedback (or at least give everyone a chance to look at the code) before accepting the changes; there was an issue that one person brought up after two people had already OK'd the code and it had been formally accepted. It was easy to revert the changes and fix the issue, but this just highlighted for me the importance of not being hasty to accept changes.
 
 * Wyatt Houston
 
