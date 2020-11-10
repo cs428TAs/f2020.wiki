@@ -31,6 +31,7 @@ Technologies:
 
 ### Code Reviews
 Dillon Harris:
+
 Each member of my team has completed a code review and has had their code reviewed. The way we are doing code reviews is using Github’s built in review functionality. Every time anyone wants to add to our codebase they must get their branch reviewed. 
 
 I was fortunate to receive feedback from both Nate and Brian on my code, it was extremely valuable because both of them have professional experience with React whereas this is my first exposure to it. It was helpful for them to comment on ways I can improve, best practices, and features that I didn’t know about. 
