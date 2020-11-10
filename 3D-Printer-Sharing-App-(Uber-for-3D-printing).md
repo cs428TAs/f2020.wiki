@@ -40,4 +40,10 @@ I have also had the opportunity to review others code, which has been helpful fo
 
 Brian Carter:
 
+As said above, we have been doing code reviews each time we submit new code to our repository in a Pull Request on Github.
+
+I have had helpful feedback as we have discussed best practices in ReactJS and deciding on code standards. I personally have learned more about functional components in React and how to best design our UI.
+
+I have had my code reviewed and it challenged me to justify what I had done and make some changes to conform to our group code quality standard.
+
 Nate Hood:
