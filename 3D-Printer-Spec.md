@@ -1,0 +1,104 @@
+# Unite3D REST API Spec
+
+Response Codes:
+- 200 OK
+- 201 Created
+  - Response from succesful POST Request
+- 400 Bad request
+  - Accompanying JSON Response will detail what parameter were incorrect
+- 401 Unauthorized
+  - Invalid JWT Token in Header for Authorized Endoint
+- 404 Not found
+  - Incorrect Endpoint
+- 405 Method Not Allowed
+  - Used wrong HTTP Method on existing endpoint
+
+### Endpoint Definition Template
+
+- Endpoint Name
+  - Method: GET || POST || PUT || DELETE etc.
+  - URI: /uri/to/this/endpoint/with/{urlparams}/in/{braces}
+    - urlparams: description of this url parameter
+    - braces: descripton of this url parameter
+  - QueryParams (if present)
+    - Required
+      - key: valid-values
+      - key: valid-values
+    - Optional
+      - key: valid-values
+      - key: valid-values
+  - Request Body JSON Spec (not valid on GET)
+    ```jsonc
+    {
+      "key": "type"
+    }
+    ```
+  - Response Body JSON Spec
+    ```jsonc
+    {
+      "key": "type"
+    }
+    ```
+
+## Endpoints
+
+- Login ✅
+  - Method: POST
+  - URI: /user/login
+  - Request Body JSON Spec (not valid on GET)
+    ```jsonc
+    {
+      "email": "string",
+      "password": "string" # Do not hash on front-end
+    }
+    ```
+  - Response Body JSON Spec
+    ```jsonc
+    {
+      "token": "string"
+    }
+    ```
+ 
+- Register ✅
+  - Method: POST
+  - URI: /user/register
+  - Request Body JSON Spec (not valid on GET)
+    ```jsonc
+    {
+      "first_name": "string", # Cannot be blank
+      "last_name": "string", # Cannot be blank
+      "email": "email@example.com",
+      "password": "password123" # Do not hash on front-end
+    }
+    ```
+  - Response Body JSON Spec
+    ```jsonc
+    {
+      "first_name": "string",
+      "last_name": "string",
+      "email": "email@example.com",
+      "token": "string" # Do not hash on front-end
+    }
+    ```
+    
+- Modeler - Get Models
+
+- Modeler - Get Offers
+
+- Modeler - Get Jobs in Progress
+
+- Modeler - Get Past Jobs
+
+- Modeler - Create Job
+
+- Modeler - Accept Bid
+
+- Vendor - Get Available Jobs
+
+- Vendor - Get My Bids
+
+- Vendor - Get Current Jobs
+
+- Vendor - Get Past Jobs
+
+- Vendor - Make Bid
