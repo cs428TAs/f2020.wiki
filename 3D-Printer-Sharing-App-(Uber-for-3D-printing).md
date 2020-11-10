@@ -24,13 +24,13 @@ Platform:
 Technologies:
  Any
 
-### The Team
+## The Team
 1. Dillon Harris
 2. Nate Hood
 3. Brian Carter
 
-### Code Reviews
-Dillon Harris:
+## Code Reviews
+### Dillon Harris:
 
 Each member of my team has completed a code review and has had their code reviewed. The way we are doing code reviews is using Github’s built in review functionality. Every time anyone wants to add to our codebase they must get their branch reviewed. 
 
@@ -38,7 +38,7 @@ I was fortunate to receive feedback from both Nate and Brian on my code, it was 
 
 I have also had the opportunity to review others code, which has been helpful for much of the same reason. It gives me insight into how React code should be written.
 
-Brian Carter:
+### Brian Carter:
 
 As said above, we have been doing code reviews each time we submit new code to our repository in a Pull Request on Github.
 
@@ -46,7 +46,7 @@ I have had helpful feedback as we have discussed best practices in ReactJS and d
 
 I have had my code reviewed and it challenged me to justify what I had done and make some changes to conform to our group code quality standard.
 
-Nate Hood:
+### Nate Hood:
 
 Echoing Dillon and Brian, we have been doing code reviews on Github where we've reviewed every new piece of code going into our code base.
 
