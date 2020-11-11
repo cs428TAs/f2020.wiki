@@ -65,7 +65,7 @@ Response Codes:
 ```jsonc
 {
   "vendor": "FK -> User",
-  "printJob" "FK -> Print Job"
+  "printJobID" "FK -> Print Job"
   "bid": "number",
   "details": "string"
 }
