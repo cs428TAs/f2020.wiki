@@ -89,6 +89,7 @@ Response Codes:
    - 201 Created
 
 ## Endpoints
+**All fields in Request Bodies are required unless stated otherwise**
 
 - Login ✅
   - Method: POST
@@ -113,20 +114,17 @@ Response Codes:
   - Request Body JSON Spec (not valid on GET)
     ```jsonc
     {
-      "first_name": "string", # Cannot be blank
-      "last_name": "string", # Cannot be blank
-      "email": "email@example.com",
-      "password": "password123" # Do not hash on front-end,
+      "first_name": "string",
+      "last_name": "string",
+      "email": "string",
+      "password": "string", # Do not hash on front-end
       "isVendor": "boolean"
     }
     ```
   - Response Body JSON Spec
     ```jsonc
     {
-      "first_name": "string",
-      "last_name": "string",
-      "email": "email@example.com",
-      "token": "string" # Do not hash on front-end
+      "token": "string"
     }
     ```
     
