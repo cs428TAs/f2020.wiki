@@ -47,7 +47,8 @@ Response Codes:
   "requestedFilament": "string",
   "requestedFill": "number" # percentage,
   "model": "File",
-  "images": "List<File>",
+  "primaryImage": "string", # base64
+  "images": "List<string>", # base64
   "details": "string",
   "budget": "number",
   "acceptedOffer": "FK -> VendorOffer",
