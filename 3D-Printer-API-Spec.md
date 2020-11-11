@@ -115,7 +115,8 @@ Response Codes:
       "first_name": "string", # Cannot be blank
       "last_name": "string", # Cannot be blank
       "email": "email@example.com",
-      "password": "password123" # Do not hash on front-end
+      "password": "password123" # Do not hash on front-end,
+      "isVendor": "boolean"
     }
     ```
   - Response Body JSON Spec
