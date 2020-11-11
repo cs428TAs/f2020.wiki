@@ -105,7 +105,11 @@ Response Codes:
     }
     ```
   - Response Body JSON Spec
-    - 201 Created
+    ```jsonc
+    {
+      "id": "string"
+    }
+    ```
 
 - Modeler - Accept Bid
 
