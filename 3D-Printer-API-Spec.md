@@ -163,7 +163,10 @@ Response Codes:
       "title": "string",
       "filament": "string",
       "fill": "int",
-      "dimensions": "string",
+      "printDimensionX": "number",
+      "printDimensionY": "number",
+      "printDimensionZ": "number",
+      "dimensionUnit": "string"
       "images: "List<File>",
       "model": "File",
       "details": "string",
