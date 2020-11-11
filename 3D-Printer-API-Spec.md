@@ -95,7 +95,7 @@ Response Codes:
 ## Endpoints
 **All fields in Request Bodies are required unless stated otherwise**
 
-**Authorized Endpoints (all except for Login & Register) require the HTTP Header: `Authorization: Bearer <your_token>`. This verifies the current user, and provides the backend all it needs to know which user to CRUD data for.**
+**Authorized Endpoints (all except for Login, Register, Verify, and Refresh) require the HTTP Header: `Authorization: Bearer <your_token>`. This verifies the current user, and provides the backend all it needs to know which user to CRUD data for.**
 
 - Login ✅
   - Method: POST
