@@ -168,7 +168,8 @@ Response Codes:
       "printDimensionY": "number",
       "printDimensionZ": "number",
       "dimensionUnit": "string"
-      "images: "List<File>",
+      "primaryImage": "string" # base64 encoded string
+      "images: "List<string>",
       "model": "File",
       "details": "string",
       "streetAddress": "string",
