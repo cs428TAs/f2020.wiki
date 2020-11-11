@@ -34,11 +34,7 @@ Response Codes:
     }
     ```
   - Response Body JSON Spec
-    ```jsonc
-    {
-      "key": "type"
-    }
-    ```
+   - 201 Created
 
 ## Endpoints
 
@@ -90,8 +86,36 @@ Response Codes:
 - Modeler - Get Past Jobs
 
 - Modeler - Create Job
+  - Method: POST
+  - URI: /user/login
+  - Request Body JSON Spec (not valid on GET)
+    ```jsonc
+    {
+      "modelName": "string",
+      "filament": "string",
+      "fill": "int",
+      "dimensions": "string",
+      "images: "List<File>",
+      "model": "File",
+      "details": "string",
+      "streetAddress": "string",
+      "city": "string",
+      "state": "string",
+      "zip": "string",
+    }
+    ```
+  - Response Body JSON Spec
+    ```jsonc
+    {
+      "token": "string"
+    }
+    ```
 
 - Modeler - Accept Bid
+
+
+-- -- -- -- --
+
 
 - Vendor - Get Available Jobs
 
