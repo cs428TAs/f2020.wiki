@@ -13,6 +13,57 @@ Response Codes:
 - 405 Method Not Allowed
   - Used wrong HTTP Method on existing endpoint
 
+## Models
+
+- User
+```jsonc
+{
+  "first_name": "string",
+  "last_name": "string",
+  "email": "string",
+  "password": "string",
+  "isVendor": "boolean"
+}
+```
+
+- Printer
+```jsonc
+{
+  "vendor": "FK -> User",
+  "make": "string",
+  "model": "string",
+  "filaments": "string[]",
+  "printDimensionX": "number",
+  "printDimensionY": "number",
+  "printDimensionZ": "number",
+  "dimensionUnit": "string"
+}
+```
+
+- Print Job
+```jsonc
+{
+  "name": "string",
+  "requestedFilament": "string",
+  "requestedFill": "number" # percentage,
+  "model": "File",
+  "images": "List<File>",
+  "details": "string",
+  "budget": "number",
+  "acceptedOffer": "FK -> VendorOffer",
+  "modeler": "FK -> User",
+}
+```
+
+-  Vendor Offer
+```jsonc
+{
+  "vendor": "FK -> User",
+  "bid": "number",
+  "details": "string"
+}
+```
+
 ### Endpoint Definition Template
 
 - Endpoint Name
