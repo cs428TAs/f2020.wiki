@@ -84,14 +84,32 @@ Response Codes:
 - Modeler - Get Jobs in Progress
 
 - Modeler - Get Past Jobs
-
-- Modeler - Create Job
-  - Method: POST
-  - URI: /user/login
+  - Method: GET
+  - URI: /job/past
   - Request Body JSON Spec (not valid on GET)
     ```jsonc
     {
-      "modelName": "string",
+      "token": "string" # token received from logging in
+    }
+    ```
+  - Response Body JSON Spec
+    ```jsonc
+    {
+      "image": "string", #this is stored as a base64 encoded string. There may be a list of them, just give us the first one
+      "title": "string",
+      "value": "int",
+      "filament": "string",
+      "dim": "string",
+    }
+    ```
+
+- Modeler - Create Job
+  - Method: POST
+  - URI: /job/create
+  - Request Body JSON Spec (not valid on GET)
+    ```jsonc
+    {
+      "title": "string",
       "filament": "string",
       "fill": "int",
       "dimensions": "string",
@@ -102,6 +120,7 @@ Response Codes:
       "city": "string",
       "state": "string",
       "zip": "string",
+      "token": "string" # token received from logging in
     }
     ```
   - Response Body JSON Spec
