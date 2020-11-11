@@ -86,14 +86,21 @@ Response Codes:
     }
     ```
   - Response Body JSON Spec
-   - 201 Created
+    ```jsonc
+    {
+      "key": "type"
+    }
+    ```
 
 ## Endpoints
 **All fields in Request Bodies are required unless stated otherwise**
 
+**Authorized Endpoints (all except for Login & Register) require the HTTP Header: `Authorization: Bearer <your_token>`. This verifies the current user, and provides the backend all it needs to know which user to CRUD data for.**
+
 - Login ✅
   - Method: POST
   - URI: /user/login
+  - **No Auth Header**
   - Request Body JSON Spec (not valid on GET)
     ```jsonc
     {
@@ -104,13 +111,21 @@ Response Codes:
   - Response Body JSON Spec
     ```jsonc
     {
-      "token": "string"
+      "token": "string",
+      "user": {
+        "id": "string",
+        "first_name": "string",
+        "last_name": "string",
+        "email": "string",
+        "isVendor": "boolean"
+      }
     }
     ```
  
 - Register ✅
   - Method: POST
   - URI: /user/register
+  - **No Auth Header**
   - Request Body JSON Spec (not valid on GET)
     ```jsonc
     {
@@ -124,7 +139,64 @@ Response Codes:
   - Response Body JSON Spec
     ```jsonc
     {
+      "token": "string",
+      "user": {
+        "id": "string",
+        "first_name": "string",
+        "last_name": "string",
+        "email": "string",
+        "isVendor": "boolean"
+      }
+    }
+    ```
+
+- Verify JWT ✅
+  - Used to check if JWT is valid, can also retrieve Currently Authorized User
+  - Method: POST
+  - URI: /user/verify
+  - **No Auth Header**
+  - Request Body JSON Spec (not valid on GET)
+    ```jsonc
+    {
       "token": "string"
+    }
+    ```
+  - Response Body JSON Spec
+    ```jsonc
+    {
+      "token": "string",
+      "user": {
+        "id": "string",
+        "first_name": "string",
+        "last_name": "string",
+        "email": "string",
+        "isVendor": "boolean"
+      }
+    }
+    ```
+
+- Refresh JWT ✅
+  - Used to get a new JWT, IE keep session alive. Each JWT token survives an hour, and you can refresh for 7 days until forced to Login again. There is a 5 minute forgiveness leeway for refreshing. Once a JWT expires, it cannot be refreshed, even if within the 7 day limit.
+  - Method: POST
+  - URI: /user/refresh
+  - **No Auth Header**
+  - Request Body JSON Spec (not valid on GET)
+    ```jsonc
+    {
+      "token": "string"
+    }
+    ```
+  - Response Body JSON Spec
+    ```jsonc
+    {
+      "token": "string",
+      "user": {
+        "id": "string",
+        "first_name": "string",
+        "last_name": "string",
+        "email": "string",
+        "isVendor": "boolean"
+      }
     }
     ```
     
