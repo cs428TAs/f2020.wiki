@@ -273,6 +273,28 @@ Response Codes:
   - Response Body JSON Spec
     - Status Code 200
 
+### Vendor - Register Printer
+  - Method: POST
+  - URI: /printer/register
+  - Request Body JSON Spec
+    ```jsonc
+    {
+      "vendor": "FK -> User",
+      "make": "string",
+      "model": "string",
+      "filaments": "string[]",
+      "printDimensionX": "number",
+      "printDimensionY": "number",
+      "printDimensionZ": "number",
+      "dimensionUnit": "string"
+    }
+    ```
+  - Response Body JSON Spec
+    ```jsonc
+    {
+      "printerID": "string"
+    }
+
 ### Vendor - Make Bid
   - Method: POST
   - URI: /jobs/bid
