@@ -206,7 +206,7 @@ Response Codes:
     }
     ```
     
-### Modeler - Who Am I
+### ~Modeler - Who Am I~ ^See Verify Endpoint
   - Method: POST
   - URI: /me
   - Request Body JSON Spec
