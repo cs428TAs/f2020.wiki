@@ -22,7 +22,7 @@ Response Codes:
   "last_name": "string",
   "email": "string",
   "password": "string",
-  "isVendor": "boolean"
+  "is_vendor": "boolean"
 }
 ```
 
@@ -33,10 +33,10 @@ Response Codes:
   "make": "string",
   "model": "string",
   "filaments": "string[]",
-  "printDimensionX": "number",
-  "printDimensionY": "number",
-  "printDimensionZ": "number",
-  "dimensionUnit": "string"
+  "print_dimension_x": "number",
+  "print_dimension_x": "number",
+  "print_dimension_z": "number",
+  "dimension_unit": "string"
 }
 ```
 
@@ -47,14 +47,14 @@ Response Codes:
   "filament": "string",
   "fill": "number" # percentage,
   "model": "File",
-  "primaryImage": "string", # base64
-  "images": "List<string>", # base64
+  "primary_image": "string", # URL to S3
+  "additional_images": "List<string>", # URLs to S3
   "details": "string",
   "budget": "number",
-  "acceptedVendorOfferID": "FK -> VendorOffer",
+  "accepted_vendor": "FK -> VendorOffer",
   "modeler": "FK -> User",
   "completed": "Boolean",
-  "streetAddress": "string",
+  "street_address": "string",
   "city": "string",
   "state": "string",
   "zip": "number"
@@ -65,7 +65,7 @@ Response Codes:
 ```jsonc
 {
   "vendor": "FK -> User",
-  "printJobID" "FK -> Print Job"
+  "print_job_id" "FK -> Print Job"
   "bid": "number",
   "details": "string"
 }
@@ -118,13 +118,7 @@ Response Codes:
     ```jsonc
     {
       "token": "string",
-      "user": {
-        "id": "string",
-        "first_name": "string",
-        "last_name": "string",
-        "email": "string",
-        "isVendor": "boolean"
-      }
+      "user": "User Model"
     }
     ```
  
@@ -133,26 +127,12 @@ Response Codes:
   - URI: /user/register
   - **No Auth Header**
   - Request Body JSON Spec (not valid on GET)
-    ```jsonc
-    {
-      "first_name": "string",
-      "last_name": "string",
-      "email": "string",
-      "password": "string", # Do not hash on front-end
-      "isVendor": "boolean"
-    }
-    ```
+     - User Model
   - Response Body JSON Spec
     ```jsonc
     {
       "token": "string",
-      "user": {
-        "id": "string",
-        "first_name": "string",
-        "last_name": "string",
-        "email": "string",
-        "isVendor": "boolean"
-      }
+      "user": "User Model"
     }
     ```
 
@@ -171,13 +151,7 @@ Response Codes:
     ```jsonc
     {
       "token": "string",
-      "user": {
-        "id": "string",
-        "first_name": "string",
-        "last_name": "string",
-        "email": "string",
-        "isVendor": "boolean"
-      }
+      "user": "User Model"
     }
     ```
 
@@ -196,36 +170,11 @@ Response Codes:
     ```jsonc
     {
       "token": "string",
-      "user": {
-        "id": "string",
-        "first_name": "string",
-        "last_name": "string",
-        "email": "string",
-        "isVendor": "boolean"
-      }
+      "user": "User Model"
     }
     ```
     
 ### ~Modeler - Who Am I~ ^See Verify Endpoint
-  - Method: POST
-  - URI: /me
-  - Request Body JSON Spec
-     ```jsonc
-    {
-      "token": "string"
-    }
-    ```
-              
-  - Response Body JSON Spec
-     ```jsonc
-    {
-        "id": "string",
-        "first_name": "string",
-        "last_name": "string",
-        "email": "string",
-        "isVendor": "boolean"
-    }
-    ```
     
      
 ### Modeler - Create Job
@@ -237,12 +186,12 @@ Response Codes:
       "title": "string",
       "filament": "string",
       "fill": "int",
-      "printDimensionX": "number",
+      "print_dimension_x": "number",
       "printDimensionY": "number",
       "printDimensionZ": "number",
       "dimensionUnit": "string",
-      "primaryImage": "string", # base64 encoded string
-      "images: "List<string>",
+      "primary_image": "string", # URL to S3
+      "additional_images: "List<string>",  # URLs to S3
       "model": "File",
       "details": "string",
       "streetAddress": "string",
