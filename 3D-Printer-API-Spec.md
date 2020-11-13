@@ -266,6 +266,7 @@ Response Codes:
           "name": "string",
           "budget": "int",
           "filament": "string",
+          "fill": "number",
           "print_dimension_x": "number",
           "print_dimension_y": "number",
           "print_dimension_z": "number",
