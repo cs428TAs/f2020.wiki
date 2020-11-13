@@ -51,7 +51,7 @@ Response Codes:
   "additional_images": "List<string>", # URLs to S3
   "details": "string",
   "budget": "number",
-  "accepted_vendor": "FK -> VendorOffer",
+  "accepted_vendor_offer": "FK -> VendorOffer || null",
   "modeler": "FK -> User",
   "completed": "Boolean",
   "street_address": "string",
@@ -65,38 +65,11 @@ Response Codes:
 ```jsonc
 {
   "vendor": "FK -> User",
-  "print_job_id" "FK -> Print Job"
+  "print_job" "FK -> Print Job"
   "bid": "number",
   "details": "string"
 }
 ```
-
-### Endpoint Definition Template
-
-- Endpoint Name
-  - Method: GET || POST || PUT || DELETE etc.
-  - URI: /uri/to/this/endpoint/with/{urlparams}/in/{braces}
-    - urlparams: description of this url parameter
-    - braces: descripton of this url parameter
-  - QueryParams (if present)
-    - Required
-      - key: valid-values
-      - key: valid-values
-    - Optional
-      - key: valid-values
-      - key: valid-values
-  - Request Body JSON Spec (not valid on GET)
-    ```jsonc
-    {
-      "key": "type"
-    }
-    ```
-  - Response Body JSON Spec
-    ```jsonc
-    {
-      "key": "type"
-    }
-    ```
 
 ## Endpoints
 **All fields in Request Bodies are required unless stated otherwise**
@@ -181,32 +154,9 @@ Response Codes:
   - Method: POST
   - URI: /jobs/create
   - Request Body JSON Spec
-    ```jsonc
-    {
-      "title": "string",
-      "filament": "string",
-      "fill": "int",
-      "print_dimension_x": "number",
-      "printDimensionY": "number",
-      "printDimensionZ": "number",
-      "dimensionUnit": "string",
-      "primary_image": "string", # URL to S3
-      "additional_images: "List<string>",  # URLs to S3
-      "model": "File",
-      "details": "string",
-      "streetAddress": "string",
-      "city": "string",
-      "state": "string",
-      "zip": "string",
-      "token": "string" # token received from logging in
-    }
-    ```
+     - Print Job Model
   - Response Body JSON Spec
-    ```jsonc
-    {
-      "printJobId": "string"
-    }
-    ```
+     - Print Job Model
     
 ### Modeler - Accept offer
   - Method: POST
@@ -215,8 +165,7 @@ Response Codes:
   - Notes: *We should probably delete all the other people that had made offers when we finally accept an offer. That way, a vendor doesn't look at their 'bids' page and have it be filled with jobs that other people got*
     ```jsonc
     {
-     "token": "string",
-     "vendorOfferID": "string"
+     "vendor_offer": "string" # uuid
     }
     ```
   - Response Body JSON Spec
@@ -226,40 +175,17 @@ Response Codes:
   - Method: POST
   - URI: /printer/register
   - Request Body JSON Spec
-    ```jsonc
-    {
-      "vendor": "FK -> User",
-      "make": "string",
-      "model": "string",
-      "filaments": "string[]",
-      "printDimensionX": "number",
-      "printDimensionY": "number",
-      "printDimensionZ": "number",
-      "dimensionUnit": "string"
-    }
-    ```
+     - Printer Model
   - Response Body JSON Spec
-    ```jsonc
-    {
-      "printerID": "string"
-    }
+     - Printer Model
 
 ### Vendor - Make Bid
   - Method: POST
   - URI: /jobs/bid
   - Request Body JSON Spec
-    ```jsonc
-    {
-      "printJobID" "FK -> Print Job"
-      "bid": "number",
-      "details": "string"
-    }
-    ```
+    - Vendor Offer Model
   - Response Body JSON Spec
-    ```jsonc
-    {
-      "vendorOfferID": "string"
-    }
+    - Vendor Offer Model
     
 ### Vendor - Mark Job as Completed
   - Method: POST
@@ -267,7 +193,7 @@ Response Codes:
   - Request Body JSON Spec
     ```jsonc
     {
-      "printJobID" "FK -> Print Job"
+      "print_job": "string" # uuid
     }
     ```
   - Response Body JSON Spec
@@ -281,15 +207,16 @@ Response Codes:
   - Request Body JSON Spec
     ```jsonc
     {
-      "printJobID": "string"
+      "print_job": "string" # uuid
     }
     ```
   - Response Body JSON Spec
     ```jsonc
     {
       "details": "string", 
-      "images": "List<string>",
-      "acceptedVendorOfferID" : "string | null",
+      "primary_image": "string", # URL to S3
+      "images": "List<string>",  # URLs to S3
+      "accepted_vendor_offer" : ""string || null" # uuid
     }
     ```
     
@@ -299,99 +226,59 @@ Response Codes:
   - Request Body JSON Spec
     ```jsonc
     {
-        "printJobID": "string"
+      "print_job": "string" # uuid
     }
     ```
   - Response Body JSON Spec
-    ```jsonc
-    {[
-    {
-      "vendorOfferID" "string",
-      "firstName": "string",
-      "lastName": "string",
-      "bid": "number",
-      "details": "string"
-    }, 
-    ...
-    {
-      "vendorOfferID" "string",
-      "firstName": "string",
-      "lastName": "string",
-      "bid": "number",
-      "details": "string"
-    }
-    ]
-    ```
-
+    - Vendor Offer Model[]
+    
 ### Vendor - Get Accepted Job Details
   - Method: GET
   - URI: /jobs/details/current-job
   - Request Body JSON Spec
     ```jsonc
     {
-      "printJobID": "string"
+      "print_job": "string" # uuid
     }
     ```
   - Response Body JSON Spec
     ```jsonc
     {
-      "modelerFirstName": "string", 
-      "modelerLastName": "string",
-      "modelerEmail": "string",
+      "modeler": "User Model",
       "streetAddress": "string",
       "city": "string",
       "state": "string",
       "zip": "number",
-      "modelFile": "File"
+      "model": "string" # URL to S3
     }
     ```
 
-   ## Getting Models / Jobs
+## Getting Models / Jobs
 ### The below APIs all have the same request and response format which are as follows:
 
-  - Request Body JSON Spec (not valid on GET)
-    ```jsonc
-    {
-      "token": "string" # token received from logging in
-    }
-    ```
+  - Request
+    - JWT in Header as described at top
   - Response Body JSON Spec
     ```jsonc
-    {
-      [
+    [
         {
-          "image": "string", #this is stored as a base64 encoded string. There may be a list of them, just give us the first one
-          "title": "string",
+          "primary_image": "string", # URL to S3
+          "name": "string",
           "budget": "int",
           "filament": "string",
-          "printDimensionX": "number",
-          "printDimensionY": "number",
-          "printDimensionZ": "number",
-          "dimensionUnit": "string",
+          "print_dimension_x": "number",
+          "print_dimension_y": "number",
+          "print_dimension_z": "number",
+          "dimension_unit": "string",
           "completed": "boolean",
-          "printJobID" "string",
+          "print_job" "string", # uuid
           "state": "string",
           "city": "string"
         },
         .
         .
         .
-        {
-          "image": "string", #this is stored as a base64 encoded string. There may be a list of them, just give us the first one
-          "title": "string",
-          "budget": "int",
-          "filament": "string",
-          "printDimensionX": "number",
-          "printDimensionY": "number",
-          "printDimensionZ": "number",
-          "dimensionUnit": "string"
-          "completed": "boolean",
-          "printJobID" "string"
-          "state": "string",
-          "city": "string"
-        }
-      ]
-    }
+    ]
     ```
 ### Modeler - Get Models
   - Method: GET
