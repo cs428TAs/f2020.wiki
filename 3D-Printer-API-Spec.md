@@ -173,7 +173,7 @@ Response Codes:
 
 ### Vendor - Register Printer
   - Method: POST
-  - URI: /printer/register
+  - URI: /user/printer/register
   - Request Body JSON Spec
      - Printer Model
   - Response Body JSON Spec
