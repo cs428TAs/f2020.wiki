@@ -150,15 +150,15 @@ Response Codes:
 ### ~Modeler - Who Am I~ ^See Verify Endpoint
     
      
-### Modeler - Create Job
+### Modeler - Create Job ✅
   - Method: POST
   - URI: /jobs/create
   - Request Body JSON Spec
-     - Print Job Model
+     - Print Job Model (omit modeler field, determined from JWT in Header)
   - Response Body JSON Spec
      - Print Job Model
     
-### Modeler - Accept offer
+### Modeler - Accept offer ✅
   - Method: POST
   - URI: /jobs/accept-offer
   - Request Body JSON Spec
@@ -175,19 +175,19 @@ Response Codes:
   - Method: POST
   - URI: /user/printer/register
   - Request Body JSON Spec
-     - Printer Model
+     - Printer Model (omit vendor field, determined from JWT in Header)
   - Response Body JSON Spec
      - Printer Model
 
-### Vendor - Make Bid
+### Vendor - Make Bid ✅
   - Method: POST
   - URI: /jobs/bid
   - Request Body JSON Spec
-    - Vendor Offer Model
+    - Vendor Offer Model (omit vendor field, determined from JWT in Header)
   - Response Body JSON Spec
     - Vendor Offer Model
     
-### Vendor - Mark Job as Completed
+### Vendor - Mark Job as Completed ✅
   - Method: POST
   - URI: /jobs/completed
   - Request Body JSON Spec
