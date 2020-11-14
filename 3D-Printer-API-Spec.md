@@ -57,7 +57,7 @@ Response Codes:
   "street_address": "string",
   "city": "string",
   "state": "string",
-  "zip": "number"
+  "zip_code": "number"
 }
 ```
 
@@ -171,7 +171,7 @@ Response Codes:
   - Response Body JSON Spec
     - Status Code 200
 
-### Vendor - Register Printer
+### Vendor - Register Printer ✅
   - Method: POST
   - URI: /user/printer/register
   - Request Body JSON Spec
@@ -199,17 +199,11 @@ Response Codes:
   - Response Body JSON Spec
     - Status Code 200
 
-   ## Pop Up Endpoints
+## Pop Up Endpoints
    
-   ### Get General Job Details
+### Get General Job Details ✅
   - Method: GET
-  - URI: /jobs/details/current-job
-  - Request Body JSON Spec
-    ```jsonc
-    {
-      "print_job": "string" # uuid
-    }
-    ```
+  - URI: /jobs/details/{print_job_id}
   - Response Body JSON Spec
     ```jsonc
     {
@@ -220,27 +214,16 @@ Response Codes:
     }
     ```
     
-   ### Modelers - Get All Vendor Offer Details
+### Modelers - Get All Vendor Offer Details ✅
  - Method: POST
-  - URI: /jobs/details/offers
-  - Request Body JSON Spec
-    ```jsonc
-    {
-      "print_job": "string" # uuid
-    }
-    ```
+  - URI: /jobs/details/{print_job_id}/offers
   - Response Body JSON Spec
     - Vendor Offer Model[]
     
-### Vendor - Get Accepted Job Details
+### Vendor - Get Accepted Job Details ✅
   - Method: GET
-  - URI: /jobs/details/current-job
+  - URI: /jobs/details/{print_job_id}
   - Request Body JSON Spec
-    ```jsonc
-    {
-      "print_job": "string" # uuid
-    }
-    ```
   - Response Body JSON Spec
     ```jsonc
     {
@@ -248,7 +231,7 @@ Response Codes:
       "streetAddress": "string",
       "city": "string",
       "state": "string",
-      "zip": "number",
+      "zip_code": "number",
       "model": "string" # URL to S3
     }
     ```
