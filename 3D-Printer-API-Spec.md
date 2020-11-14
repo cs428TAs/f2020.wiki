@@ -152,7 +152,7 @@ Response Codes:
      
 ### Modeler - Create Job ✅
   - Method: POST
-  - URI: /jobs/create
+  - URI: /jobs
   - Request Body JSON Spec
      - Print Job Model (omit modeler field, determined from JWT in Header)
   - Response Body JSON Spec
@@ -266,43 +266,43 @@ Response Codes:
     ```
 ### Modeler - Get Models
   - Method: GET
-  - URI: /jobs/models-created
+  - URI: /jobs/list
   - Description: *List of all the models the modeler has created*
  
 ### Modeler - Get Offers
   - Method: GET
-  - URI: /jobs/received-offers
+  - URI: /jobs/list?filter=offers-pending
   - Description: *List of all the models the modeler has received offers on but hasn't accepted an offer yet.*
 
 ### Modeler - Get Jobs in Progress
   - Method: GET
-  - URI: /jobs/printing-in-progress
+  - URI: /jobs/list?filter=accepted-incomplete
   - Description: *List of all the models the modeler has accepted offeres on but have not yet been completed.*
 
 ### Modeler - Get Past Jobs
 
   - Method: GET
-  - URI: /jobs/models-completed
+  - URI: /jobs/list?filter=accepted-complete
   - Description: *List of all the models the modeler has accepted offeres on AND have been completed.*
  
 ### Vendor - Get Available Jobs
   - Method: GET
-  - URI: /jobs/available
+  - URI: /jobs/list
   - Description: *List of all the jobs a vendor can put a bid on.*
 
 ### Vendor - Get My Bids
   - Method: GET
-  - URI: /jobs/bid
+  - URI: /jobs/list?filter=bids
   - Description: *List of all the jobs a vendor has bidded for.*
  
 ### Vendor - Get Current Jobs
   - Method: GET
-  - URI: /jobs/current
+  - URI: /jobs/list?filter=progress-pending
   - Description: *List of all the jobs a vendor has won the bid and has not marked as completed.*
 
 ### Vendor - Get Past Jobs
   - Method: GET
-  - URI: /jobs/past
+  - URI: /jobs/list?filter=completed
   - Description: *List of all the jobs a vendor has won the bid and are completed.*
 
  -- -- -- -- -- 
