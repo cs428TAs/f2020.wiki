@@ -152,7 +152,7 @@ Response Codes:
      
 ### Modeler - Create Job ✅
   - Method: POST
-  - URI: /jobs
+  - URI: /jobs/list
   - Request Body JSON Spec
      - Print Job Model (omit modeler field, determined from JWT in Header)
   - Response Body JSON Spec
