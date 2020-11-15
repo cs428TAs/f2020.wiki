@@ -19,6 +19,9 @@ Weekly Status Report #6 [10/31/2020]
 Weekly Status Report #7 [10/31/2020]
 ![](https://i.imgur.com/KlIRuhx.png)
 
+Weekly Status Report #8 [10/31/2020]
+![](https://i.imgur.com/wqwOtIX.png)
+
 
 
 
