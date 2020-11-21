@@ -18,6 +18,7 @@ Ultimately, **Health History** is meant to make doctor's visits easier and less 
 6. [10/31 Status Report](https://docs.google.com/spreadsheets/d/1ZVGpTQx4rBpVY0Fbkxy1fmPQXi0MnetD8ZoDvKWaCSY/edit?usp=sharing)
 7. [11/7 Status Report](https://docs.google.com/spreadsheets/d/1POQP8G2H4A39lm8vZ7q2E41ER5AurAuH8thKThAqjvk/edit?usp=sharing)
 8. [11/14 Status Report](https://docs.google.com/spreadsheets/d/1odmZpY1wo4OFWLqMyYESVkQ0vdWNlp0sVToQShm3HnU/edit?usp=sharing)
+9. [11/21 Status Report](https://docs.google.com/spreadsheets/d/1Pvtd8LJjzqATg52KPSr5o7gbWzeYGMklAjy8cJdKIvM/edit?usp=sharing)
 
 # Deliverables
 
