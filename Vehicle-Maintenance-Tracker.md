@@ -27,7 +27,7 @@ Finalized Team:
 1. [31 October 2020](https://docs.google.com/spreadsheets/d/111iOYgji3It8fQ1EcRbn3soJL25vgt8kBhUUZTEmPDs/edit?usp=sharing)
 1. [7 November 2020](https://docs.google.com/spreadsheets/d/1kwSzCo_vZedG0ssvvRHqa6XXcI-6ritKosfW4BpVidM/edit?usp=sharing)
 1. [14 November 2020](https://docs.google.com/spreadsheets/d/1saT2x5O6FUg9SqJzlLC7M66bHAbaWrur_azqOU6Afdg/edit?usp=sharing)
-1. [21 November 2020](https://docs.google.com/spreadsheets/d/14jjScnlXBiwOik-48WQCMXDFdFuD-DoEx_RmEE2xs8s/edit?usp=sharing)
+1. [28 November 2020](https://docs.google.com/spreadsheets/d/14jjScnlXBiwOik-48WQCMXDFdFuD-DoEx_RmEE2xs8s/edit?usp=sharing)
 
 ## Deliverables
 3. [Project Requirements Document](https://docs.google.com/document/d/1lo0bPlRK1KJWZDpEGVZEhDArLz2Hi675SEImw3YKTlw/edit?usp=sharing)
