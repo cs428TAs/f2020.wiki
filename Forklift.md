@@ -53,3 +53,4 @@ https://github.com/mcsederberg/fall2020
 * [11/7](https://docs.google.com/spreadsheets/d/1EvfG1ZEe6KjehakTOiy9cj5XBSGdBacxi4x9AYZYE94/edit?usp=sharing)  --> check Week 7 tab at bottom
 * [11/14](https://docs.google.com/spreadsheets/d/1EvfG1ZEe6KjehakTOiy9cj5XBSGdBacxi4x9AYZYE94/edit?usp=sharing) --> check Week 8 tab at bottom
 * [11/28](https://docs.google.com/spreadsheets/d/1EvfG1ZEe6KjehakTOiy9cj5XBSGdBacxi4x9AYZYE94/edit?usp=sharing) --> check Week 9 tab at bottom
+* [12/5](https://docs.google.com/spreadsheets/d/1EvfG1ZEe6KjehakTOiy9cj5XBSGdBacxi4x9AYZYE94/edit?usp=sharing) --> check Week 10 tab at bottom
