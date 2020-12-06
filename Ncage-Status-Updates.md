@@ -10,22 +10,23 @@ Weekly Status Report #3 [10/10/2020]
 Weekly Status Report #4 [10/17/2020]
 ![](https://i.imgur.com/NwQKJp5.png)
 
-Weekly Status Report #5 [10/17/2020]
+Weekly Status Report #5 [10/31/2020]
 ![](https://i.imgur.com/acAfcaS.png)
 
-Weekly Status Report #6 [10/31/2020]
+Weekly Status Report #6 [11/7/2020]
 ![](https://i.imgur.com/ORrV1bQ.png)
 
-Weekly Status Report #7 [10/31/2020]
+Weekly Status Report #7 [11/14/2020]
 ![](https://i.imgur.com/KlIRuhx.png)
 
-Weekly Status Report #8 [10/31/2020]
+Weekly Status Report #8 [11/21/2020]
 ![](https://i.imgur.com/wqwOtIX.png)
 
-Weekly Status Report #9 [10/31/2020]
+Weekly Status Report #9 [11/28/2020]
 ![](https://i.imgur.com/k1UrXI6.png)
 
-
+Weekly Status Report #10 [12/5/2020]
+![](https://i.imgur.com/NXLhgS8.png)
 
 
 
